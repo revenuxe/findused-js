@@ -1,11 +1,11 @@
 "use client";
 
-import { Users, Package, DollarSign, Star } from "lucide-react";
+import { Users, Package, CalendarCheck, Star } from "lucide-react";
 
 const stats = [
   { icon: Users, value: "500+", label: "Happy Customers" },
   { icon: Package, value: "1000+", label: "Devices Sold" },
-  { icon: DollarSign, value: "7+", label: "Years Industry Expert" },
+  { icon: CalendarCheck, value: "7+", label: "Years of Experience" },
   { icon: Star, value: "4.9/5", label: "Customer Rating" },
 ];
 

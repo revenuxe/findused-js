@@ -252,8 +252,10 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
         <div className="container max-w-7xl px-4">
           {step !== "booking" && <div className="mb-8 text-center">
             <h1 className="text-3xl font-bold">{seoCopy.heading}</h1>
-            <p className="mx-auto mt-3 max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
-            <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
+            {step !== "method" && <>
+              <p className="mx-auto mt-3 max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
+              <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
+            </>}
           </div>}
 
           {catalogError && <section role="alert" className="mx-auto mb-6 max-w-xl rounded-2xl border bg-card p-6 text-center"><h2 className="text-xl font-semibold">Let’s get your device selected</h2><p className="mt-3 text-sm leading-6 text-muted-foreground">{catalogError}</p><div className="mt-5 flex flex-wrap justify-center gap-3"><button type="button" className="rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground" onClick={() => setRetryCount(count => count + 1)}>Try again</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={() => { setStepOverride(null); setCatalog(true); router.push(categorySlug ? "/sell/" + categorySlug : "/sell"); }}>Choose another device</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={onForm}>Request a callback</button></div></section>}
@@ -272,6 +274,11 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           {step === "method" && categorySlug && (
             <SellMethodSelector category={categorySlug} onEvaluate={onEvaluate} onForm={onForm} />
           )}
+
+          {step === "method" && <div className="mx-auto mt-8 max-w-3xl text-center">
+            <p className="mx-auto max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
+            <p className="mt-4 text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
+          </div>}
 
           {step === "method" && brands.length > 0 && <nav aria-label="Browse device brands" className="mt-8 rounded-2xl border bg-card p-5"><h2 className="text-lg font-semibold">Browse {categorySlug} brands</h2><div className="mt-4 flex flex-wrap gap-3">{brands.map(brand => <Link key={brand.id} href={`/sell/${categorySlug}/${brand.slug}`} className="rounded-xl border px-4 py-2 text-sm text-primary hover:bg-primary/5">{brand.name}</Link>)}</div></nav>}
           {step === "brand" && (

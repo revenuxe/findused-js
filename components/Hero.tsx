@@ -60,11 +60,11 @@ const Hero = ({ location, title, description }: HeroProps = {}) => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center mb-6 sm:mb-8 px-4 sm:px-0">
-            <Button variant="cta" size="lg" asChild className="w-full sm:w-auto sm:min-w-[220px] h-11 sm:h-12 text-sm sm:text-base">
+          <div className="grid grid-cols-2 sm:flex gap-2 sm:gap-3 justify-center items-center mb-6 sm:mb-8">
+            <Button variant="cta" size="lg" asChild className="w-full min-w-0 px-2 sm:px-8 sm:w-auto sm:min-w-[220px] h-11 sm:h-12 text-xs min-[360px]:text-sm sm:text-base">
               <Link href="/sell/laptop">Sell Now</Link>
             </Button>
-            <Button variant="outline" size="lg" asChild className="w-full sm:w-auto sm:min-w-[220px] h-11 sm:h-12 text-sm sm:text-base">
+            <Button variant="outline" size="lg" asChild className="w-full min-w-0 px-2 sm:px-8 sm:w-auto sm:min-w-[220px] h-11 sm:h-12 text-xs min-[360px]:text-sm sm:text-base">
               <Link href="/sell/laptop">Get Instant Quote</Link>
             </Button>
           </div>
