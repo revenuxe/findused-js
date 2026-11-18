@@ -9,7 +9,7 @@ export function generateStaticParams() { return serviceAreas.map(area => ({ area
 export function generateMetadata({ params }: { params: { area: string } }): Metadata {
   const area = serviceAreas.find(item => item.slug === params.area);
   if (!area) notFound();
-  const title = `Sell Laptop & Desktop in ${area.name}, Bangalore | Hulumart`;
+  const title = `Sell Used Laptop in ${area.name}, Bangalore | Hulumart`;
   const url = `https://www.hulumart.com/bangalore/areas/${area.slug}`;
   return {
     title: { absolute: title }, description: area.intro,

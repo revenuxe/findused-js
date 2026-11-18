@@ -1,17 +1,7 @@
-import type { Metadata } from "next";
 import { PageClient } from "./page-client";
-import { sellingLandings } from "@/lib/selling-landings";
+import { landingMetadata } from "@/lib/landing-seo";
 
-const description = sellingLandings["models/imac"].intro;
-const title = "Sell Your IMac in Bangalore | Hulumart";
-
-export const metadata: Metadata = {
-  title: { absolute: title },
-  description,
-  alternates: { canonical: "https://www.hulumart.com/models/imac" },
-  openGraph: { title, description, url: "https://www.hulumart.com/models/imac", type: "website", siteName: "Hulumart", images: [{ url: "/assets/hulumart-logo.png", width: 640, height: 121, alt: "Hulumart" }] },
-  twitter: { card: "summary", title, description, images: ["/assets/hulumart-logo.png"] },
-};
+export const metadata = landingMetadata("models/imac");
 
 export default function Page() {
   return <PageClient />;

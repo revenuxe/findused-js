@@ -20,17 +20,18 @@ export default function SellingLanding({ data }: { data: SellingLandingData }) {
   const related = Object.entries(sellingLandings).filter(([key, item]) => key !== route && (route === "bangalore" || item.brandSlug === data.brandSlug));
   const pageUrl = "https://www.hulumart.com/" + route;
   const schema = { "@context": "https://schema.org", "@graph": [
-    { "@type": "WebPage", "@id": pageUrl + "#webpage", url: pageUrl, name: "Sell your " + data.name + " in Bangalore | Hulumart", description: data.intro, inLanguage: "en-IN", breadcrumb: { "@id": pageUrl + "#breadcrumb" } },
+    { "@type": "WebPage", "@id": pageUrl + "#webpage", url: pageUrl, name: "Sell used " + data.name + " in Bangalore | Hulumart", description: data.intro, inLanguage: "en-IN", breadcrumb: { "@id": pageUrl + "#breadcrumb" } },
     { "@type": "BreadcrumbList", "@id": pageUrl + "#breadcrumb", itemListElement: breadcrumbs.map((crumb, i) => ({ "@type": "ListItem", position: i + 1, name: crumb.name, item: "https://www.hulumart.com" + crumb.path })) }
   ] };
   const city = data.city || "Bangalore";
   const category = data.category === "desktop" ? "desktop" : "laptop";
   const deviceHref = `/sell/${category}${data.brandSlug ? `/${data.brandSlug}` : ""}`;
   const DeviceIcon = category === "desktop" ? Monitor : Laptop;
-  const headingName = data.name.replace(/ (laptop|desktop)$/i, "");
+  const headingName = `used ${data.name}`;
   const headingWidth = Math.max(`Sell your ${headingName}`.length, `in ${city}.`.length) * 0.54;
   const whatsappHref = `https://wa.me/919886579923?text=${encodeURIComponent(`Hi Hulumart, I’d like to sell my ${data.name} in ${city}. Can you help me with the process?`)}`;
   const faqs = [
+    { question: details.heading + "?", answer: details.paragraphs.join(" ") },
     { question: `How do I sell my ${data.name}?`, answer: `Start by selecting your device in the catalog. Share its configuration, condition, contact details, and pickup pincode. Our team will follow up to discuss the assessment and available collection arrangements.` },
     { question: "How is the offer decided?", answer: `The exact configuration, age, working condition, and inspection all affect the offer. For a ${data.name}, ${data.factors[0].toLowerCase()} are useful starting details. Confirm the final amount and terms before handing over your device.` },
     { question: "Can I sell a damaged or faulty device?", answer: "Tell us about any damage or faults before booking. Acceptance and pricing depend on the model and the issue; contact the team if you are unsure or cannot find your device in the catalog." },
@@ -43,7 +44,7 @@ export default function SellingLanding({ data }: { data: SellingLandingData }) {
     <Header />
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      {data.category === "both" ? <Hero location={city} title={<><span className="block">Sell laptop or desktop</span><span className="block text-primary">in {city}.</span></>} description={data.intro} /> : (<section className="relative overflow-hidden border-b border-primary/10 bg-gradient-to-br from-primary/[0.06] via-background to-secondary/[0.06]">
+      {data.category === "both" ? <Hero location={city} title={<><span className="block">Laptop &amp; desktop buyers</span><span className="block text-primary">in {city}.</span></>} description={data.intro} /> : (<section className="relative overflow-hidden border-b border-primary/10 bg-gradient-to-br from-primary/[0.06] via-background to-secondary/[0.06]">
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 top-20 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
         <div className="container relative px-5 pb-10 pt-5 sm:px-8 sm:pb-14 lg:pb-20">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-[11px] text-muted-foreground sm:mb-12 sm:text-xs">

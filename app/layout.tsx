@@ -9,6 +9,8 @@ import ScrollToTop from "@/components/ScrollToTop";
 import MobileBottomNav from "@/components/MobileBottomNav";
 
 const inter = Inter({ subsets: ["latin"] });
+const analyticsId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const analyticsEnabled = Boolean(analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) && analyticsId !== "G-XXXXXXXXXX");
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hulumart.com"),
@@ -56,9 +58,7 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
-  alternates: {
-    canonical: "https://www.hulumart.com",
-  },
+
   icons: {
     icon: { url: "/favicon.ico?v=hulumart", type: "image/x-icon" },
     apple: "/assets/hulumart-icon.png",
@@ -121,9 +121,10 @@ export default function RootLayout({
             }),
           }}
         />
-        {/* Google Analytics 4 */}
+        {/* Enable only when a real measurement ID is configured. */}
+        {analyticsEnabled && <>
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
+          src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`}
           strategy="afterInteractive"
         />
         <Script id="ga4" strategy="afterInteractive">
@@ -131,9 +132,10 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-XXXXXXXXXX');
+            gtag('config', '${analyticsId}');
           `}
         </Script>
+        </>}
       </head>
       <body className={inter.className}>
         <Suspense fallback={null}>

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { PageClient } from "./page-client";
 
 export const metadata: Metadata = {
-  title: "About Us - Hulumart | India's Trusted Platform for Selling Used Laptops",
-  description: "Learn about Hulumart's mission to make selling used laptops and desktops easy, fast, and transparent. Trusted by thousands across Bangalore.",
+  title: { absolute: "About Hulumart | Used Computer Buyers in Bangalore" },
+  description: "Learn about Hulumart's mission to make selling used laptops and desktops easy, fast, and transparent. Trusted by 500+ happy customers.",
   alternates: { canonical: "https://www.hulumart.com/about" },
 };
 

@@ -1,17 +1,7 @@
-import type { Metadata } from "next";
 import { PageClient } from "./page-client";
-import { sellingLandings } from "@/lib/selling-landings";
+import { landingMetadata } from "@/lib/landing-seo";
 
-const description = sellingLandings["gaming/asus-rog"].intro;
-const title = "Sell Your ASUS ROG Laptop in Bangalore | Hulumart";
-
-export const metadata: Metadata = {
-  title: { absolute: title },
-  description,
-  alternates: { canonical: "https://www.hulumart.com/gaming/asus-rog" },
-  openGraph: { title, description, url: "https://www.hulumart.com/gaming/asus-rog", type: "website", siteName: "Hulumart", images: [{ url: "/assets/hulumart-logo.png", width: 640, height: 121, alt: "Hulumart" }] },
-  twitter: { card: "summary", title, description, images: ["/assets/hulumart-logo.png"] },
-};
+export const metadata = landingMetadata("gaming/asus-rog");
 
 export default function Page() {
   return <PageClient />;

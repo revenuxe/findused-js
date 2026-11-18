@@ -41,10 +41,10 @@ export const PageClient = () => {
         <main className="flex-1 py-12 md:py-20">
           <div className="container max-w-5xl">
             <h1 className="mb-4 text-3xl font-bold tracking-tight text-center">
-              What Device Needs Repair?
+              Laptop &amp; Desktop Repair in Bangalore
             </h1>
             <p className="mb-12 text-center text-muted-foreground">
-              Select your device type to get started with our expert repair services
+              Choose your laptop or desktop to request repair in Bangalore. Share the fault and model so our team can discuss diagnosis and service availability.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -70,6 +70,14 @@ export const PageClient = () => {
               ))}
             </div>
           </div>
+          <section className="container mt-12 max-w-5xl">
+            <div className="rounded-2xl border bg-card p-6">
+              <h2 className="text-2xl font-semibold">What to include in your repair enquiry</h2>
+              <p className="mt-4 leading-7 text-muted-foreground">Tell us the full model and whether the problem affects startup, charging, the screen, keyboard, or everyday performance. Mention liquid exposure, accidental damage, and earlier repairs. Describe when the fault occurs rather than assuming a part needs replacement.</p>
+              <h2 className="mt-6 text-xl font-semibold">Confirm diagnosis and cost before repair</h2>
+              <p className="mt-3 leading-7 text-muted-foreground">Ask about inspection charges, replacement parts, estimated turnaround, and any warranty on the proposed work. Back up accessible files before service. If the computer will not start, tell the team whether preserving data is a priority before approving work.</p>
+            </div>
+          </section>
         </main>
 
         <Footer />

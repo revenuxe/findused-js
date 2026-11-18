@@ -34,7 +34,7 @@ const TrustSignals = () => {
             Why Choose Hulumart?
           </h2>
           <p className="text-lg text-muted-foreground">
-            Trusted by thousands of satisfied customers
+            Trusted by 500+ happy customers
           </p>
         </div>
 

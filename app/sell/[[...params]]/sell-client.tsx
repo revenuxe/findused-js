@@ -8,6 +8,7 @@ import { cachedCatalog } from "@/lib/catalog-cache";
 import { resolveBrandLogo } from "@/lib/brand-logos";
 import Link from "next/link";
 import type { CatalogPageData, CatalogEntry } from "@/lib/catalog-server";
+import { catalogCopy } from "@/lib/catalog-seo";
 import SellingGuideLinks from "@/components/SellingGuideLinks";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -58,6 +59,8 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
   const [loadingBrands, setLoadingBrands] = useState(false);
   const [loadingSeries, setLoadingSeries] = useState(false);
   const [loadingModels, setLoadingModels] = useState(false);
+
+  const seoCopy = catalogCopy(initialData);
 
   // Derive current step from URL — deterministic, no flicker
   const categorySlug = (route[0] === "laptop" || route[0] === "desktop") ? route[0] as Category : null;
@@ -248,8 +251,9 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
       <main className="flex-1 bg-muted/20 py-10">
         <div className="container max-w-7xl px-4">
           {step !== "booking" && <div className="mb-8 text-center">
-            <h1 className="text-3xl font-bold">{step === "series" ? `Choose your ${brandObj?.name || "laptop"} series` : step === "model" ? `Choose your ${seriesObj?.name || "device"} model` : step === "brand" ? `Choose your ${categorySlug || "device"} brand` : "Sell your device"}</h1>
-            <p className="mt-2 text-muted-foreground">Quick, simple and convenient.</p>
+            <h1 className="text-3xl font-bold">{seoCopy.heading}</h1>
+            <p className="mx-auto mt-3 max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
+            <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
           </div>}
 
           {catalogError && <section role="alert" className="mx-auto mb-6 max-w-xl rounded-2xl border bg-card p-6 text-center"><h2 className="text-xl font-semibold">Let’s get your device selected</h2><p className="mt-3 text-sm leading-6 text-muted-foreground">{catalogError}</p><div className="mt-5 flex flex-wrap justify-center gap-3"><button type="button" className="rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground" onClick={() => setRetryCount(count => count + 1)}>Try again</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={() => { setStepOverride(null); setCatalog(true); router.push(categorySlug ? "/sell/" + categorySlug : "/sell"); }}>Choose another device</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={onForm}>Request a callback</button></div></section>}

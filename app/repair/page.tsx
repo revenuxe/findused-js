@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { PageClient } from "./page-client";
 
 export const metadata: Metadata = {
-  title: "Laptop & Desktop Repair Services - Hulumart",
-  description: "Get your laptop or desktop repaired by certified technicians. Affordable rates and quick turnaround.",
+  title: { absolute: "Laptop & Desktop Repair in Bangalore | Hulumart" },
+  description: "Request laptop or desktop repair in Bangalore. Describe screen, battery, charging, or startup faults and discuss diagnosis, pricing, and service availability.",
   alternates: { canonical: "https://www.hulumart.com/repair" },
 };
 
