@@ -1,4 +1,3 @@
-import { businessPostalAddress } from "@/lib/business-address";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -29,8 +28,6 @@ export const metadata: Metadata = {
     "instant quote",
     "doorstep pickup",
     "laptop buyback",
-    "lr bande",
-    "rt nagar",
   ],
   authors: [{ name: "Hulumart" }],
   openGraph: {
@@ -73,54 +70,7 @@ export default function RootLayout({
   return (
     <html lang="en-IN">
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "Hulumart",
-              url: "https://www.hulumart.com",
-              logo: "https://www.hulumart.com/assets/hulumart-logo.png",
-              description: "Sell used laptops and desktops with Hulumart in Bangalore",
-              telephone: "+919886579923",
-              address: businessPostalAddress,
-              contactPoint: {
-                "@type": "ContactPoint",
-                telephone: "+919886579923",
-                email: "hulumart.com@gmail.com",
-                contactType: "Customer Service",
-                areaServed: "IN",
-                availableLanguage: ["English", "Hindi"],
-              },
-              sameAs: [],
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              name: "Hulumart",
-              image: "https://www.hulumart.com/assets/hulumart-logo.png",
-              telephone: "+919886579923",
-              priceRange: "₹₹",
-              address: businessPostalAddress,
-              url: "https://www.hulumart.com",
-              email: "hulumart.com@gmail.com",
-              openingHoursSpecification: [
-                {
-                  "@type": "OpeningHoursSpecification",
-                  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-                  opens: "10:00",
-                  closes: "19:00",
-                },
-              ],
-            }),
-          }}
-        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "Hulumart", url: "https://www.hulumart.com", logo: "https://www.hulumart.com/assets/hulumart-logo.png" }) }} />
         {/* Enable only when a real measurement ID is configured. */}
         {analyticsEnabled && <>
         <Script
@@ -141,7 +91,7 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <ScrollToTop />
         </Suspense>
-        <Providers>{children}<MobileBottomNav /></Providers>
+        <Providers><div role="status" className="border-b border-amber-300 bg-amber-50 px-4 py-3 text-center text-sm text-slate-900">We are currently offline and are not accepting orders or enquiries. We will be back soon.</div>{children}<MobileBottomNav /></Providers>
       </body>
     </html>
   );

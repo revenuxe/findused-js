@@ -1,6 +1,5 @@
 "use client";
 
-import { businessAddress } from "@/lib/business-address";
 
 
 import Link from "next/link";
@@ -117,7 +116,7 @@ export const PageClient = () => {
                   <li><strong>Withdraw Consent:</strong> Opt-out of marketing communications</li>
                 </ul>
                 <p className="mt-4">
-                  To exercise these rights, please contact us at hulumart.com@gmail.com
+                  Our communication channels are currently offline. Please check back for updates.
                 </p>
               </section>
 
@@ -167,8 +166,7 @@ export const PageClient = () => {
                   If you have questions or concerns about this Privacy Policy or our data practices, please <Link href="/contact" className="text-primary hover:underline">contact us</Link>:
                 </p>
                 <p className="mt-2">
-                  <strong>Email:</strong> hulumart.com@gmail.com<br />
-                  <strong>Address:</strong> {businessAddress.full}
+                  We are currently offline and are not accepting enquiries. We will be back soon.
                 </p>
               </section>
 

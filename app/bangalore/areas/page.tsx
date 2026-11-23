@@ -21,7 +21,7 @@ export default function AreasPage() {
       <MapPin aria-hidden="true" className="mb-4 h-5 w-5 text-secondary" /><h2 className="text-lg font-semibold">{area.name}</h2>
       <p className="mt-2 text-sm leading-6 text-muted-foreground">{area.intro}</p>
       <Link href={`/bangalore/areas/${area.slug}`} className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Sell a device in {area.name}<ArrowRight aria-hidden="true" className="h-4 w-4" /></Link>
-      <a href={`https://wa.me/919886579923?text=${encodeURIComponent(`Hi Hulumart, I would like to check device pickup in ${area.name}. My pincode is: `)}`} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary"><img src="/assets/whatsapp-mark.svg" width={18} height={18} alt="" />Check pickup availability<ArrowRight aria-hidden="true" className="h-4 w-4" /></a>
+      <a href={"/contact"} rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary"><img src="/assets/whatsapp-mark.svg" width={18} height={18} alt="" />Check pickup availability<ArrowRight aria-hidden="true" className="h-4 w-4" /></a>
     </section>)}</div>
     <section className="mt-8 rounded-2xl bg-muted/40 p-5 sm:p-7"><h2 className="text-xl font-semibold">Can’t find your area?</h2><p className="mt-2 text-sm leading-7 text-muted-foreground">This list is a starting guide, not a complete coverage guarantee. Contact us with your pincode to ask about another Bangalore location.</p><Link href="/contact" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Contact our team<ArrowRight aria-hidden="true" className="h-4 w-4" /></Link></section>
   </main><Footer /></>;

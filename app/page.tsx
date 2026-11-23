@@ -1,4 +1,3 @@
-import { businessPostalAddress } from "@/lib/business-address";
 import type { Metadata } from "next";
 import { HomeClient } from "./home-client";
 

@@ -1,6 +1,5 @@
 "use client";
 
-import { businessAddress } from "@/lib/business-address";
 
 
 import Header from "@/components/Header";
@@ -70,8 +69,7 @@ export const PageClient = () => {
                 <div className="space-y-4 text-muted-foreground">
                   <p>
                     Founded in 2018, Hulumart began with a simple mission: to make quality technology accessible to everyone.
-                    Based at {businessAddress.full}, we serve customers looking for
-                    in refurbished and pre-owned laptops and desktops.
+                    We help customers explore refurbished and pre-owned laptops and desktops.
                   </p>
                   <p>
                     Over the past 7 years, we've helped over 500 customers find the perfect device for their needs, whether

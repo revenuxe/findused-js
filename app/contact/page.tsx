@@ -3,7 +3,7 @@ import { PageClient } from "./page-client";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact Hulumart Bangalore | Laptop Sale & Repair Enquiries" },
-  description: "Contact Hulumart for queries about selling your used laptop or desktop. We're available via email, phone, and WhatsApp.",
+  description: "Hulumart is currently offline. Orders, repair bookings, and enquiries are paused. We will be back soon.",
   alternates: { canonical: "https://www.hulumart.com/contact" },
 };
 

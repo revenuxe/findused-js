@@ -29,9 +29,9 @@ export default function MobileBottomNav() {
     <nav aria-label="Mobile primary navigation" className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-40 mx-auto max-w-lg rounded-[24px] border border-primary/[0.08] bg-background/95 p-1.5 shadow-[0_8px_32px_-8px_hsl(var(--foreground)/0.2)] backdrop-blur-xl md:hidden">
       <div className="grid h-16 grid-cols-5 items-center gap-0.5">
         {destinations.slice(0, 2).map(renderLink)}
-        <a href="https://wa.me/919886579923?text=Hi%21%20I%20want%20to%20sell%20or%20repair%20my%20device." target="_blank" rel="noopener noreferrer" aria-label="Chat with Hulumart on WhatsApp (opens in a new tab)" className={cn(itemClass, "gap-1 text-foreground")}>
+        <a href="/contact" rel="noopener noreferrer" aria-label="Hulumart is currently offline" className={cn(itemClass, "gap-1 text-foreground")}>
           <span className="-mt-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#08bf64] to-[#009f39] shadow-[0_4px_12px_-3px_rgba(0,159,57,0.5)] ring-4 ring-background transition-transform duration-200 group-hover:-translate-y-0.5 group-active:scale-95 motion-reduce:transform-none"><img src="/assets/whatsapp.svg" alt="" className="h-8 w-8" /></span>
-          <span>WhatsApp</span>
+          <span>Offline</span>
         </a>
         {renderLink(destinations[2])}
         <Sheet open={open} onOpenChange={setOpen}>

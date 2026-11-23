@@ -1,6 +1,5 @@
 "use client";
 
-import { businessAddress } from "@/lib/business-address";
 
 
 import Link from "next/link";
@@ -142,8 +141,7 @@ export const PageClient = () => {
                   For questions about these Terms and Conditions, please <Link href="/contact" className="text-primary hover:underline">contact us</Link> at:
                 </p>
                 <p className="mt-2">
-                  <strong>Email:</strong> hulumart.com@gmail.com<br />
-                  <strong>Address:</strong> {businessAddress.full}
+                  We are currently offline and are not accepting enquiries. We will be back soon.
                 </p>
               </section>
 
