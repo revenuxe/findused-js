@@ -1,0 +1,92 @@
+{
+  "dell/latitude-5480-2017": {
+    "overview": "The Dell Latitude 5480 is offered in the following manufacturer configurations. Installed hardware and upgrades vary by unit.",
+    "specs": {
+      "Processor": "Intel Core U/H-series up to i7",
+      "Generation": "6th / 7th generation Intel Core",
+      "RAM": "Up to 32GB DDR4; two slots",
+      "Storage": "Up to 512GB M.2 SSD or 1TB HDD",
+      "Graphics": "Intel HD 520/530/620/630; optional GeForce 930MX",
+      "Display": "14-inch HD / Full HD; optional touch"
+    },
+    "strengths": [
+      "Memory and storage configuration choices"
+    ],
+    "considerations": [
+      "Match the full processor and display configuration before assessment"
+    ],
+    "source": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/Latitude-5280-5480-5580-spec-sheet.pdf"
+  },
+  "dell/latitude-5580-2017": {
+    "overview": "The Dell Latitude 5580 is offered in the following manufacturer configurations. Installed hardware and upgrades vary by unit.",
+    "specs": {
+      "Processor": "Intel Core U/H-series up to i7",
+      "Generation": "6th / 7th generation Intel Core",
+      "RAM": "Up to 32GB DDR4; two slots",
+      "Storage": "Up to 512GB M.2 SSD or 1TB HDD",
+      "Graphics": "Intel HD graphics; optional GeForce 930MX/940MX",
+      "Display": "15.6-inch HD / Full HD; optional touch"
+    },
+    "strengths": [
+      "Memory and storage configuration choices"
+    ],
+    "considerations": [
+      "Match the full processor and display configuration before assessment"
+    ],
+    "source": "https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/Latitude-5280-5480-5580-spec-sheet.pdf"
+  },
+  "dell/latitude-5400-2019": {
+    "overview": "The Dell Latitude 5400 is offered in the following manufacturer configurations. Installed hardware and upgrades vary by unit.",
+    "specs": {
+      "Processor": "Core i3-8145U; i5-8265U/8365U; i7-8665U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "4GB?32GB DDR4; two SO-DIMM slots",
+      "Storage": "Up to 1TB NVMe SSD; SATA SSD or up to 1TB HDD options",
+      "Graphics": "Intel UHD 620; optional Radeon 540X 2GB",
+      "Display": "14-inch HD 1366 ? 768 or Full HD 1920 ? 1080; touch optional"
+    },
+    "strengths": [
+      "Memory and storage configuration choices"
+    ],
+    "considerations": [
+      "Match the full processor and display configuration before assessment"
+    ],
+    "source": "https://downloads.dell.com/topicspdf/latitude-14-5400-laptop_Owners-Manual2_en-us.pdf"
+  },
+  "dell/latitude-7400-2019": {
+    "overview": "The Dell Latitude 7400 is offered in the following manufacturer configurations. Installed hardware and upgrades vary by unit.",
+    "specs": {
+      "Processor": "Core i5-8265U/8365U; Core i7-8665U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "4GB?32GB DDR4-2400; two SO-DIMM slots",
+      "Storage": "M.2 SATA / PCIe SSD options up to 1TB",
+      "Graphics": "Integrated Intel UHD Graphics 620",
+      "Display": "14-inch HD / Full HD, 60Hz; touch and privacy-panel options"
+    },
+    "strengths": [
+      "Memory and storage configuration choices"
+    ],
+    "considerations": [
+      "Match the full processor and display configuration before assessment"
+    ],
+    "source": "https://dl.dell.com/topicspdf/latitude-14-7400-laptop_owners-manual2_en-us.pdf"
+  },
+  "dell/latitude-3410-2020": {
+    "overview": "The Dell Latitude 3410 is offered in the following manufacturer configurations. Installed hardware and upgrades vary by unit.",
+    "specs": {
+      "Processor": "Celeron 5205U; Core i3-10110U; i5-10210U/10310U; i7-10510U",
+      "Generation": "10th generation Intel Core; Celeron 5000-series option",
+      "RAM": "4GB?32GB DDR4; two slots; 2400/2667MHz by CPU",
+      "Storage": "Up to 512GB M.2 NVMe SSD; 500GB / 1TB HDD options",
+      "Graphics": "Intel UHD; optional GeForce MX230 2GB",
+      "Display": "14-inch HD / Full HD, 60Hz; touch optional"
+    },
+    "strengths": [
+      "Memory and storage configuration choices"
+    ],
+    "considerations": [
+      "Match the full processor and display configuration before assessment"
+    ],
+    "source": "https://dl.dell.com/topicspdf/latitude-14-3410-laptop_owners-manual2_en-us.pdf"
+  }
+}

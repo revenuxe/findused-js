@@ -1,0 +1,620 @@
+{
+  "lenovo/thinkpad-t450-2015": {
+    "overview": "The ThinkPad T450 is offered with 4th or 5th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-4030U / i5-4300U; i3-5010U / i5-5200U / i5-5300U / i7-5500U / i7-5600U",
+      "Generation": "4th or 5th generation Intel Core",
+      "RAM": "Up to 16GB DDR3L-1600; two SO-DIMM slots",
+      "Storage": "2.5-inch SATA SSD, HDD or SSHD; optional M.2 SSD",
+      "Graphics": "Intel HD 4400 or HD 5500",
+      "Display": "14-inch HD, HD+ or Full HD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T450/ThinkPad_T450_Spec.PDF"
+  },
+  "lenovo/thinkpad-t450s-2015": {
+    "overview": "The ThinkPad T450s is offered with 5th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-5200U / i5-5300U / i7-5600U",
+      "Generation": "5th generation Intel Core",
+      "RAM": "Up to 12GB DDR3L-1600; 4GB soldered plus one SO-DIMM",
+      "Storage": "2.5-inch SATA SSD, HDD or SSHD; optional M.2 SSD",
+      "Graphics": "Intel HD 5500; optional GeForce 940M 1GB in selected regions",
+      "Display": "14-inch HD+ or Full HD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T450s/ThinkPad_T450s_Spec.PDF"
+  },
+  "lenovo/thinkpad-t460-2016": {
+    "overview": "The ThinkPad T460 is offered with 6th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-6100U / i5-6200U / i5-6300U / i7-6500U / i7-6600U",
+      "Generation": "6th generation Intel Core",
+      "RAM": "Up to 32GB DDR3L-1600; two SO-DIMM slots",
+      "Storage": "SATA SSD, PCIe NVMe SSD or 2.5-inch HDD; SSHD on selected models",
+      "Graphics": "Intel HD 520; optional GeForce 940MX 2GB in selected regions",
+      "Display": "14-inch HD or Full HD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T460/ThinkPad_T460_Spec.PDF"
+  },
+  "lenovo/thinkpad-t460s-2016": {
+    "overview": "The ThinkPad T460s is offered with 6th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-6200U / i5-6300U / i7-6600U",
+      "Generation": "6th generation Intel Core",
+      "RAM": "Up to 20GB or 24GB DDR4-2133; 4GB or 8GB soldered plus one SO-DIMM",
+      "Storage": "M.2 SATA SSD or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD 520; optional GeForce 930M 2GB in selected regions",
+      "Display": "14-inch Full HD IPS or WQHD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T460s/ThinkPad_T460s_Spec.PDF"
+  },
+  "lenovo/thinkpad-t470-2017": {
+    "overview": "The ThinkPad T470 is offered with 6th or 7th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-6200U / 6300U, i7-6500U / 6600U; i3-7100U, i5-7200U / 7300U, i7-7500U / 7600U",
+      "Generation": "6th or 7th generation Intel Core",
+      "RAM": "Up to 32GB DDR4-2400; two SO-DIMM slots",
+      "Storage": "2.5-inch SATA HDD/SSD or M.2 PCIe NVMe SSD; optional second 128GB SATA M.2 drive",
+      "Graphics": "Intel HD 520/620; optional GeForce 940MX 2GB",
+      "Display": "14-inch HD or Full HD; optional Full HD IPS touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T470/ThinkPad_T470_Spec.PDF"
+  },
+  "lenovo/thinkpad-t470s-2017": {
+    "overview": "The ThinkPad T470s is offered with 6th or 7th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-6200U / 6300U, i7-6600U; i5-7200U / 7300U, i7-7500U / 7600U",
+      "Generation": "6th or 7th generation Intel Core",
+      "RAM": "Up to 20GB or 24GB DDR4-2400; soldered memory plus one SO-DIMM",
+      "Storage": "M.2 SATA or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD 520 or HD 620",
+      "Display": "14-inch Full HD IPS or WQHD IPS; optional Full HD touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T470s/ThinkPad_T470s_Spec.PDF"
+  },
+  "lenovo/thinkpad-t480s-2018": {
+    "overview": "The ThinkPad T480s is offered with 7th or 8th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-7200U / 7300U; i5-8250U / 8350U; i7-8550U / 8650U",
+      "Generation": "7th or 8th generation Intel Core",
+      "RAM": "Up to 20GB or 24GB DDR4-2400; soldered memory plus one SO-DIMM",
+      "Storage": "M.2 SATA or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD/UHD 620; optional GeForce MX150 2GB",
+      "Display": "14-inch Full HD or WQHD; optional Full HD touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T480s/ThinkPad_T480s_Spec.PDF"
+  },
+  "lenovo/thinkpad-t490-2019": {
+    "overview": "The ThinkPad T490 is offered with 8th or 10th generation intel core; availability varies by region. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-8265U / 8365U / 10210U; i7-8565U / 8665U / 10510U / 10710U",
+      "Generation": "8th or 10th generation Intel Core; availability varies by region",
+      "RAM": "Up to 40GB or 48GB DDR4-2400; soldered memory plus one SO-DIMM",
+      "Storage": "One M.2 SSD; Lenovo lists up to 256GB 2242 or 1TB 2280",
+      "Graphics": "Intel UHD; optional GeForce MX250 2GB",
+      "Display": "14-inch HD, Full HD IPS or WQHD IPS; touch/privacy options vary"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T490/ThinkPad_T490_Spec.PDF"
+  },
+  "lenovo/thinkpad-t490s-2019": {
+    "overview": "The ThinkPad T490s is offered with 8th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-8265U / 8365U; i7-8565U / 8665U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "8GB, 16GB or 32GB soldered DDR4-2400; no memory slots",
+      "Storage": "One M.2 SSD; up to 128GB 2242 or 1TB 2280 in Lenovo's sheet",
+      "Graphics": "Intel UHD integrated graphics",
+      "Display": "14-inch display; Full HD and WQHD IPS options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T490s/ThinkPad_T490s_Spec.PDF"
+  },
+  "lenovo/thinkpad-x250-2015": {
+    "overview": "The ThinkPad X250 is offered with 4th generation i5-4300u or 5th generation intel core options. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-4300U; i3-5010U / i5-5200U / i5-5300U / i7-5600U",
+      "Generation": "4th generation i5-4300U or 5th generation Intel Core options",
+      "RAM": "Up to 8GB with i5-4300U or 16GB with other listed CPUs; DDR3L-1600; one SO-DIMM",
+      "Storage": "2.5-inch SATA SSD/HDD/SSHD; optional M.2 SSD",
+      "Graphics": "Intel HD 4400 or HD 5500, CPU dependent",
+      "Display": "12.5-inch HD or Full HD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X250/ThinkPad_X250_Spec.PDF"
+  },
+  "lenovo/thinkpad-x260-2016": {
+    "overview": "The ThinkPad X260 is offered with 6th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-6006U / 6100U; i5-6200U / 6300U; i7-6500U / 6600U",
+      "Generation": "6th generation Intel Core",
+      "RAM": "Up to 16GB DDR4-2133; one SO-DIMM slot",
+      "Storage": "SATA SSD, PCIe NVMe SSD or 2.5-inch HDD/SSHD",
+      "Graphics": "Intel HD 520",
+      "Display": "12.5-inch HD or Full HD IPS; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X260/ThinkPad_X260_Spec.PDF"
+  },
+  "lenovo/thinkpad-x270-2017": {
+    "overview": "The ThinkPad X270 is offered with 6th or 7th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-6006U / 6100U, i5-6200U / 6300U, i7-6500U / 6600U; i3-7100U, i5-7200U / 7300U, i7-7500U / 7600U",
+      "Generation": "6th or 7th generation Intel Core",
+      "RAM": "Up to 16GB DDR4-2400; one SO-DIMM",
+      "Storage": "2.5-inch SATA HDD/SSD or M.2 PCIe NVMe SSD; optional 128GB second M.2 SATA SSD",
+      "Graphics": "Intel HD 520 or HD 620",
+      "Display": "12.5-inch HD or Full HD IPS; optional Full HD touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X270/ThinkPad_X270_Spec.PDF"
+  },
+  "lenovo/thinkpad-x280-2018": {
+    "overview": "The ThinkPad X280 is offered with 7th or 8th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-7020U / 7130U / 8130U; i5-7200U / 7300U / 8250U / 8350U; i7-8550U / 8650U",
+      "Generation": "7th or 8th generation Intel Core",
+      "RAM": "4GB, 8GB or 16GB soldered DDR4-2400; no sockets",
+      "Storage": "M.2 SATA SSD or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD/UHD 620",
+      "Display": "12.5-inch HD or Full HD; optional Full HD touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X280/ThinkPad_X280_Spec.PDF"
+  },
+  "lenovo/thinkpad-x390-2019": {
+    "overview": "The ThinkPad X390 is offered with 8th or 10th generation intel core; regional availability varies. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-8145U; i5-8265U / 8365U / 10210U; i7-8565U / 8665U / 10510U / 10710U",
+      "Generation": "8th or 10th generation Intel Core; regional availability varies",
+      "RAM": "4GB, 8GB, 16GB or 32GB soldered DDR4-2400; 32GB not offered with 10th-gen CPUs",
+      "Storage": "One M.2 SSD; up to 128GB 2242 or 1TB 2280 in Lenovo's sheet",
+      "Graphics": "Intel UHD integrated graphics",
+      "Display": "13.3-inch HD or Full HD IPS; optional Full HD touch/privacy panel"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X390/ThinkPad_X390_Spec.PDF"
+  },
+  "lenovo/thinkpad-e450-2015": {
+    "overview": "The ThinkPad E450 is offered with 4th or 5th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-4005U / 5005U; i5-5200U; i7-5500U",
+      "Generation": "4th or 5th generation Intel Core",
+      "RAM": "Up to 16GB DDR3L-1600; two SO-DIMM slots",
+      "Storage": "2.5-inch SATA SSD, HDD or hybrid drive",
+      "Graphics": "Intel HD 4400/5500; optional Radeon R5 M240 1GB or R7 M260 2GB",
+      "Display": "14-inch HD or Full HD; selected touch configurations"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E450/ThinkPad_E450_Spec.PDF"
+  },
+  "lenovo/thinkpad-e460-2016": {
+    "overview": "The ThinkPad E460 is offered with 6th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-6100U / i5-6200U / i7-6500U",
+      "Generation": "6th generation Intel Core",
+      "RAM": "Up to 16GB DDR3L-1600; two SO-DIMM slots",
+      "Storage": "2.5-inch SATA SSD, HDD or SSHD",
+      "Graphics": "Intel HD 520; optional Radeon R5 M330 2GB or R7 M360 2GB",
+      "Display": "14-inch HD or Full HD IPS; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E460/ThinkPad_E460_Spec.PDF"
+  },
+  "lenovo/thinkpad-e470-2017": {
+    "overview": "The ThinkPad E470 is offered with 6th or 7th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-6100U / 7100U; i5-6200U / 7200U; i7-6500U / 7500U",
+      "Generation": "6th or 7th generation Intel Core",
+      "RAM": "Up to 32GB DDR4-2133; two SO-DIMM slots",
+      "Storage": "2.5-inch SATA SSD or HDD",
+      "Graphics": "Intel HD 520/620; optional GeForce 920MX or 940MX 2GB",
+      "Display": "14-inch HD or Full HD; IPS available"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E470/ThinkPad_E470_Spec.PDF"
+  },
+  "lenovo/thinkpad-e480-2018": {
+    "overview": "The ThinkPad E480 is offered with 7th or 8th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-7020U / 7130U / 8130U; i5-7200U / 8250U; i7-8550U",
+      "Generation": "7th or 8th generation Intel Core",
+      "RAM": "Up to 32GB DDR4-2133/2400; two SO-DIMM slots",
+      "Storage": "Up to two drives: 2.5-inch HDD up to 2TB or SATA SSD up to 256GB; M.2 SSD up to 512GB",
+      "Graphics": "Intel HD/UHD 620; optional Radeon RX 550 2GB",
+      "Display": "14-inch HD or Full HD IPS; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E480/ThinkPad_E480_Spec.PDF"
+  },
+  "lenovo/thinkpad-e490-2019": {
+    "overview": "The ThinkPad E490 is offered with 8th generation intel core. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i3-8145U / i5-8265U / i5-8365U / i7-8565U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "Up to 32GB DDR4-2400; two SO-DIMM slots",
+      "Storage": "Up to two drives: one 2.5-inch SATA HDD and one M.2 SATA or PCIe NVMe SSD",
+      "Graphics": "Intel UHD; optional Radeon RX 550X 2GB",
+      "Display": "14-inch HD or Full HD; WVA option; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E490/ThinkPad_E490_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-3-2015": {
+    "overview": "The ThinkPad X1 Carbon 3rd Gen is offered with 5th generation intel core; x1 carbon chassis generation 3. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-5200U / 5300U; i7-5500U / 5600U",
+      "Generation": "5th generation Intel Core; X1 Carbon chassis generation 3",
+      "RAM": "4GB, 8GB or 16GB soldered DDR3L-1600; no sockets",
+      "Storage": "M.2 SATA SSD or PCIe 2.0 x4 SSD",
+      "Graphics": "Intel HD 5500",
+      "Display": "14-inch Full HD or WQHD IPS; optional touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_3rd_Gen/ThinkPad_X1_Carbon_3rd_Gen_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-4-2016": {
+    "overview": "The ThinkPad X1 Carbon 4th Gen is offered with 6th generation intel core; x1 carbon chassis generation 4. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-6200U / 6300U; i7-6500U / 6600U",
+      "Generation": "6th generation Intel Core; X1 Carbon chassis generation 4",
+      "RAM": "4GB, 8GB or 16GB soldered LPDDR3-1866; no sockets",
+      "Storage": "M.2 SATA or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD 520",
+      "Display": "14-inch Full HD IPS or WQHD IPS; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_4th_Gen/ThinkPad_X1_Carbon_4th_Gen_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-5-2017": {
+    "overview": "The ThinkPad X1 Carbon 5th Gen is offered with 6th or 7th generation intel core; x1 carbon chassis generation 5. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-6200U / 6300U / 7200U / 7300U; i7-6500U / 6600U / 7500U / 7600U",
+      "Generation": "6th or 7th generation Intel Core; X1 Carbon chassis generation 5",
+      "RAM": "8GB or 16GB soldered LPDDR3-1866; no sockets",
+      "Storage": "M.2 SATA or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD 520 or HD 620",
+      "Display": "14-inch Full HD IPS or WQHD IPS; non-touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_5th_Gen/ThinkPad_X1_Carbon_5th_Gen_Spec.PDF"
+  },
+  "lenovo/thinkpad-t14-gen-1-2020": {
+    "overview": "The ThinkPad T14 Gen 1 is offered with 10th generation intel core or amd ryzen pro 4000; chassis gen 1. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5-10210U / 10310U, i7-10510U / 10610U / 10710U / 10810U; AMD Ryzen PRO 4450U / 4650U / 4750U",
+      "Generation": "10th generation Intel Core or AMD Ryzen PRO 4000; chassis Gen 1",
+      "RAM": "Intel: up to 40GB/48GB DDR4-2666. AMD: up to 24GB/32GB DDR4-3200. Soldered RAM plus one SO-DIMM",
+      "Storage": "One PCIe NVMe SSD; Intel sheet lists up to 2TB 2280, AMD up to 1TB 2280",
+      "Graphics": "Intel UHD with optional MX330 2GB; AMD Radeon integrated",
+      "Display": "14-inch HD/Full HD; Intel also offers UHD; touch options vary"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_1_Intel/ThinkPad_T14_Gen_1_Intel_Spec.PDF",
+    "additionalSources": [
+      {
+        "label": "Lenovo PSREF · AMD configuration",
+        "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_1_AMD/ThinkPad_T14_Gen_1_AMD_Spec.PDF"
+      }
+    ]
+  },
+  "lenovo/thinkpad-t14-gen-2-2021": {
+    "overview": "The ThinkPad T14 Gen 2 is offered with 11th generation intel core or amd ryzen 5000; chassis gen 2. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-1135G7 / 1145G7, i7-1165G7 / 1185G7; Ryzen 3 PRO 5450U, Ryzen 5 5600U / PRO 5650U, Ryzen 7 PRO 5850U",
+      "Generation": "11th generation Intel Core or AMD Ryzen 5000; chassis Gen 2",
+      "RAM": "Up to 40GB/48GB DDR4-3200; soldered RAM plus one SO-DIMM",
+      "Storage": "One PCIe NVMe SSD; up to 256GB M.2 2242 or 2TB 2280; slot runs at PCIe 3.0 x4",
+      "Graphics": "Intel Iris Xe/UHD, optional MX450 2GB; AMD Radeon integrated",
+      "Display": "14-inch Full HD or UHD IPS; touch/privacy choices vary"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_2_Intel/ThinkPad_T14_Gen_2_Intel_Spec.PDF",
+    "additionalSources": [
+      {
+        "label": "Lenovo PSREF · AMD configuration",
+        "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_2_AMD/ThinkPad_T14_Gen_2_AMD_Spec.PDF"
+      }
+    ]
+  },
+  "lenovo/thinkpad-t14-gen-3-2022": {
+    "overview": "The ThinkPad T14 Gen 3 is offered with 12th generation intel core or amd ryzen pro 6000; chassis gen 3. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5-1235U / 1240P / 1245U / 1250P, i7-1255U / 1260P / 1265U / 1270P / 1280P; Ryzen PRO 6650U / 6850U",
+      "Generation": "12th generation Intel Core or AMD Ryzen PRO 6000; chassis Gen 3",
+      "RAM": "Intel: up to 40GB/48GB DDR4-3200 with SO-DIMM. AMD: 8GB/16GB/32GB soldered LPDDR5-6400",
+      "Storage": "One M.2 2280 PCIe NVMe SSD; 256GB to 2TB listed",
+      "Graphics": "Intel Iris Xe/UHD, optional MX550 2GB; AMD Radeon 660M/680M",
+      "Display": "14-inch 16:10 WUXGA, 2.2K or WQUXGA; selected touch options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.PDF",
+    "additionalSources": [
+      {
+        "label": "Lenovo PSREF · AMD configuration",
+        "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_AMD/ThinkPad_T14_Gen_3_AMD_Spec.PDF"
+      }
+    ]
+  },
+  "lenovo/thinkpad-t14-gen-4-2023": {
+    "overview": "The ThinkPad T14 Gen 4 is offered with 13th generation intel core or amd ryzen pro 7000; chassis gen 4. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-1335U / 1340P / 1345U / 1350P, i7-1355U / 1360P / 1365U / 1370P; Ryzen PRO 7540U / 7840U",
+      "Generation": "13th generation Intel Core or AMD Ryzen PRO 7000; chassis Gen 4",
+      "RAM": "Intel: DDR4 up to 40GB, DDR5 up to 32GB, or soldered LPDDR5x up to 32GB. AMD: 8GB/16GB/32GB soldered LPDDR5/LPDDR5x",
+      "Storage": "One M.2 2280 PCIe 4.0 NVMe SSD; up to 2TB",
+      "Graphics": "Intel Iris Xe/UHD, optional MX550 4GB on P-series; AMD Radeon 740M/780M",
+      "Display": "14-inch 16:10 WUXGA/2.2K IPS or 2.8K OLED; selected touch options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_4_Intel/ThinkPad_T14_Gen_4_Intel_Spec.PDF",
+    "additionalSources": [
+      {
+        "label": "Lenovo PSREF · AMD configuration",
+        "url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_4_AMD/ThinkPad_T14_Gen_4_AMD_Spec.PDF"
+      }
+    ]
+  },
+  "lenovo/x1-carbon-gen-6-2018": {
+    "overview": "The ThinkPad X1 Carbon 6th Gen is offered with 7th or 8th generation intel core; chassis generation 6. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-7300U / 8250U / 8350U; i7-8550U / 8650U",
+      "Generation": "7th or 8th generation Intel Core; chassis generation 6",
+      "RAM": "8GB or 16GB soldered LPDDR3-2133; no sockets",
+      "Storage": "M.2 SATA or PCIe 3.0 x4 NVMe SSD",
+      "Graphics": "Intel HD/UHD 620",
+      "Display": "14-inch Full HD or WQHD; HDR WQHD option; optional Full HD touch"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_6th_Gen/ThinkPad_X1_Carbon_6th_Gen_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-7-2019": {
+    "overview": "The ThinkPad X1 Carbon Gen 7 is offered with 8th or 10th generation intel core; chassis generation 7. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-8265U / 8365U / 10210U; i7-8565U / 8665U / 10510U / 10710U",
+      "Generation": "8th or 10th generation Intel Core; chassis generation 7",
+      "RAM": "8GB or 16GB soldered LPDDR3-2133; no slots",
+      "Storage": "One M.2 SSD up to 2TB; SATA or PCIe NVMe",
+      "Graphics": "Intel UHD integrated graphics",
+      "Display": "14-inch Full HD, WQHD or UHD IPS; selected touch/privacy options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_7th_Gen/ThinkPad_X1_Carbon_7th_Gen_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-8-2020": {
+    "overview": "The ThinkPad X1 Carbon Gen 8 is offered with 10th generation intel core; chassis generation 8. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-10210U / 10310U; i7-10510U / 10610U / 10710U / 10810U",
+      "Generation": "10th generation Intel Core; chassis generation 8",
+      "RAM": "8GB or 16GB soldered LPDDR3-2133; no slots",
+      "Storage": "One M.2 2280 PCIe 3.0 NVMe SSD; up to 2TB",
+      "Graphics": "Intel UHD integrated graphics",
+      "Display": "14-inch Full HD, WQHD or UHD IPS; selected touch/privacy options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_Gen_8/ThinkPad_X1_Carbon_Gen_8_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-9-2021": {
+    "overview": "The ThinkPad X1 Carbon Gen 9 is offered with 11th generation intel core; chassis generation 9. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-1135G7 / 1145G7; i7-1165G7 / 1185G7",
+      "Generation": "11th generation Intel Core; chassis generation 9",
+      "RAM": "8GB, 16GB or 32GB soldered LPDDR4x-4266; no slots",
+      "Storage": "One M.2 2280 PCIe 4.0 NVMe SSD; up to 2TB",
+      "Graphics": "Intel Iris Xe integrated graphics",
+      "Display": "14-inch 16:10 WUXGA or WQUXGA IPS; selected touch/privacy options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_Gen_9/ThinkPad_X1_Carbon_Gen_9_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-10-2022": {
+    "overview": "The ThinkPad X1 Carbon Gen 10 is offered with 12th generation intel core; chassis generation 10. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-1235U / 1240P / 1245U / 1250P; i7-1255U / 1260P / 1265U / 1270P / 1280P",
+      "Generation": "12th generation Intel Core; chassis generation 10",
+      "RAM": "8GB, 16GB or 32GB soldered LPDDR5-5200; no slots",
+      "Storage": "One M.2 2280 PCIe NVMe SSD; 256GB–2TB listed",
+      "Graphics": "Intel Iris Xe integrated graphics",
+      "Display": "14-inch WUXGA/2.2K/WQUXGA IPS or 2.8K OLED; selected touch options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_Gen_10/ThinkPad_X1_Carbon_Gen_10_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-11-2023": {
+    "overview": "The ThinkPad X1 Carbon Gen 11 is offered with 13th generation intel core; chassis generation 11. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core i5-1335U / 1340P / 1345U; i7-1355U / 1360P / 1365U / 1370P",
+      "Generation": "13th generation Intel Core; chassis generation 11",
+      "RAM": "16GB, 32GB or 64GB soldered LPDDR5/LPDDR5x; no slots",
+      "Storage": "One M.2 2280 PCIe 4.0 NVMe SSD; up to 2TB",
+      "Graphics": "Intel Iris Xe integrated graphics",
+      "Display": "14-inch WUXGA/2.2K IPS or 2.8K OLED; selected touch/privacy options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_Gen_11/ThinkPad_X1_Carbon_Gen_11_Spec.PDF"
+  },
+  "lenovo/x1-carbon-gen-12-2024": {
+    "overview": "The ThinkPad X1 Carbon Gen 12 is offered with intel core ultra series 1; chassis generation 12. Lenovo's platform sheet documents the processor, memory, storage, graphics and screen choices below. Match the complete machine type and installed configuration when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Core Ultra 5 125H / 125U / 135U; Core Ultra 7 155H / 155U / 165H / 165U",
+      "Generation": "Intel Core Ultra Series 1; chassis generation 12",
+      "RAM": "16GB, 32GB or 64GB soldered LPDDR5x-6400; no slots",
+      "Storage": "One M.2 2280 PCIe 4.0 NVMe SSD; 256GB–2TB listed",
+      "Graphics": "Intel Graphics on U-series or Intel Arc on H-series",
+      "Display": "14-inch WUXGA IPS 60Hz or 2.8K OLED 120Hz; selected touch options"
+    },
+    "strengths": [
+      "Manufacturer-documented memory and display configurations"
+    ],
+    "considerations": [
+      "Options vary by machine type and region; record installed hardware and upgrades"
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_X1_Carbon_Gen_12/ThinkPad_X1_Carbon_Gen_12_Spec.PDF"
+  }
+}

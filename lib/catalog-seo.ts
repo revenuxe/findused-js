@@ -1,4 +1,5 @@
 import type { CatalogPageData } from "./catalog-server";
+import { getModelProfile, modelDisplayName } from "./model-content";
 
 export function catalogCopy(data: CatalogPageData) {
   const segments = data.routeKey.split("/").filter(Boolean);
@@ -13,9 +14,11 @@ export function catalogCopy(data: CatalogPageData) {
     detail: "Select the category that matches your computer. Use laptop for a portable computer and desktop for a tower or all-in-one. Keep the charger or power cables ready and list separate monitors and accessories when describing the sale.",
   };
   if (data.model) return {
-    heading: `Sell Your ${data.model.name}`,
-    title: `Sell ${data.model.name} in Bangalore | FindUsed`,
-    description: `Request an assessment for your ${data.model.name}. Share condition and pickup details, then confirm the inspected offer and payment terms.`,
+    heading: `Sell Your ${modelDisplayName(data)}`,
+    title: `Sell ${modelDisplayName(data)} in Bangalore | FindUsed`,
+    description: getModelProfile(data)
+      ? `Sell your ${modelDisplayName(data)} in Bangalore. Check processor, RAM and SSD specifications, prepare your device and request a configuration-based assessment.`
+      : `Request an assessment for your ${modelDisplayName(data)}. Share condition and pickup details, then confirm the inspected offer and payment terms.`,
     detail: "Check that this exact model matches your device before submitting a request. Describe faults and repairs and confirm the final assessed offer before handover.",
   };
   return {

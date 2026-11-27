@@ -1,0 +1,47 @@
+import Link from "next/link";
+import { Cpu, Layers3, MemoryStick, HardDrive, Monitor, Check, ClipboardList, BookOpen, ChevronDown, ExternalLink } from "lucide-react";
+import type { CatalogPageData } from "@/lib/catalog-server";
+import { getModelProfile, modelDisplayName, modelSpecificationCards } from "@/lib/model-content";
+
+export default function ModelOverview({ data }: { data: CatalogPageData }) {
+  if (!data.model) return null;
+  const profile = getModelProfile(data);
+  const name = modelDisplayName(data);
+  const apple = data.brand?.slug === "apple";
+  const specs = profile?.specs ?? {};
+  const icons = [Cpu, Layers3, MemoryStick, HardDrive, Monitor, Monitor];
+  const highlights = modelSpecificationCards(profile);
+  const sources = profile ? [{ label: "Manufacturer specifications", url: profile.source }, ...(profile.additionalSources ?? [])] : [];
+  const faqs = [
+    { question: `How do I check the processor, RAM and SSD in my ${name}?`, answer: apple ? "Open Apple menu > About This Mac to record the chip and memory. Open System Settings > General > Storage for drive capacity. Match the exact model before submitting your details." : "On Windows, open Settings > System > About for the processor and installed RAM. In Task Manager > Performance, check Memory and Disk for more details. Compare the model label or manufacturer product number with this catalog entry." },
+    { question: `What affects the resale value of a ${name}?`, answer: "The exact CPU, installed RAM, storage type and capacity, graphics, battery health, display condition, repairs and included charger affect assessment. A model name alone is not a confirmed resale price. Request an inspection-based offer for your configuration." },
+    { question: `Can I sell my ${name} after upgrading its storage or memory?`, answer: "Describe the installed configuration and upgrades when requesting assessment. Include drive capacity and any replaced parts. Available upgrades depend on the exact hardware; confirm compatibility before buying parts." },
+  ];
+  return <article aria-labelledby="model-overview-heading" className="mx-auto mt-8 max-w-5xl overflow-hidden rounded-3xl border-2 border-slate-200 bg-white shadow-[0_12px_40px_-16px_rgba(15,23,42,0.18)] sm:mt-10">
+    <header className="border-b border-blue-100 bg-gradient-to-br from-blue-50/80 via-white to-white p-5 sm:p-8">
+      <p className="mb-3 flex items-center gap-2 text-sm font-semibold text-primary"><BookOpen className="h-4 w-4" aria-hidden="true" />Know your laptop</p>
+      <h1 id="model-overview-heading" className="text-2xl font-bold leading-tight tracking-tight text-slate-950 sm:text-3xl">{name}</h1>
+      <p className="mt-2 text-base font-medium text-slate-600">Overview, specifications &amp; selling guide</p>
+      <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600">{profile?.overview ?? `Find the configuration of your ${name} before requesting an assessment. The complete model number, processor, installed memory and drive capacity help us assess your device in Bangalore.`}</p>
+    </header>
+    <nav aria-label="Product information" className="flex gap-1 overflow-x-auto border-b border-slate-200 bg-slate-50/80 px-3 sm:px-6">{[{ id: "model-specifications", label: profile ? "Specifications" : "Your configuration" }, { id: "model-selling-guide", label: "Selling guide" }, { id: "model-questions", label: "FAQs" }].map((item, index) => <a key={item.id} className={`shrink-0 border-b-2 px-3 py-4 text-sm font-semibold transition-colors hover:bg-blue-50 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary ${index === 0 ? "border-primary text-primary" : "border-transparent text-slate-600"}`} href={`#${item.id}`}>{item.label}</a>)}</nav>
+    <div className="space-y-8 p-5 sm:space-y-10 sm:p-8">
+      <section aria-label="Key specifications" className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 lg:grid-cols-3">{highlights.map((item, index) => {
+        const Icon = icons[index] ?? Cpu;
+        return <div key={item.label} className="min-w-0 rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50/80 to-white p-4 shadow-sm"><div className="mb-4 flex items-center gap-2 text-primary"><Icon className="h-5 w-5 shrink-0" aria-hidden="true" /><h2 className="text-sm font-medium">{item.label}</h2></div><p className="break-words text-base font-bold leading-6 text-slate-900">{item.value}</p><p className="mt-2 text-sm leading-5 text-slate-500">{item.detail}</p></div>;
+      })}</section>
+      <section id="model-specifications" className="scroll-mt-24">
+        <h2 className="text-xl font-bold text-slate-950">{profile ? "Detailed specifications" : "Find your configuration"}</h2>
+        {profile ? <>
+          <p className="mt-2 text-sm leading-6 text-slate-600">Published manufacturer options. Specifications vary by part number, region and any upgrades.</p>
+          <dl className="mt-5 divide-y divide-slate-200 overflow-hidden rounded-2xl border border-slate-200">{Object.entries(specs).map(([label, value]) => <div key={label} className="grid gap-2 p-4 odd:bg-slate-50 sm:grid-cols-[160px_1fr] sm:gap-6 sm:px-5"><dt className="text-sm font-semibold leading-7 text-slate-900">{label}</dt><dd className="min-w-0 text-base leading-7 text-slate-600">{value}</dd></div>)}</dl>
+          {profile.configurations && <div className="mt-6"><h3 className="text-base font-semibold text-slate-900">Published configuration examples</h3><div className="mt-3 grid gap-3 sm:grid-cols-2">{profile.configurations.map(config => <div key={config.model} className="rounded-2xl border border-slate-200 p-4"><h4 className="text-base font-bold text-slate-900">{config.model}</h4><p className="mt-2 text-sm leading-6 text-slate-600">{config.processor}<br />{config.ram} · {config.storage}</p></div>)}</div></div>}
+          <aside aria-label="Specification sources" className="mt-5 rounded-xl bg-slate-50 p-4"><p className="text-sm font-medium text-slate-700">Official product references</p><ul className="mt-2 space-y-2">{sources.map(source => <li key={source.url}><a href={source.url} className="inline-flex items-center gap-2 text-sm leading-6 text-primary underline decoration-primary/25 underline-offset-4 hover:decoration-primary">{source.label}<ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /></a></li>)}</ul><p className="mt-2 text-sm text-slate-500">Reviewed 27 November 2026</p></aside>
+        </> : <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-5"><p className="text-base leading-7 text-slate-600">Manufacturer specifications for this entry are still being researched. You can find your installed configuration here:</p><ol className="mt-4 list-decimal space-y-3 pl-5 text-base leading-7 text-slate-700"><li>{apple ? "Open About This Mac for the chip and memory." : "Open Settings > System > About for the CPU and RAM."}</li><li>{apple ? "Open System Settings > General > Storage for drive capacity." : "Open Task Manager > Performance > Disk for drive type and capacity."}</li><li>Include the full model or product number and any upgrades with your pickup request.</li></ol></div>}
+      </section>
+      {profile && <section className="grid gap-4 sm:grid-cols-2">{[{ title: "Model highlights", items: profile.strengths, icon: Check }, { title: "Before your assessment", items: profile.considerations, icon: ClipboardList }].map(group => <div key={group.title} className="rounded-2xl border border-slate-200 p-5"><h2 className="flex items-center gap-2 text-base font-bold text-slate-900"><group.icon className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" />{group.title}</h2><ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-600">{group.items.map(item => <li key={item}>{item}</li>)}</ul></div>)}</section>}
+      <section id="model-selling-guide" className="scroll-mt-24 rounded-2xl border border-blue-100 bg-blue-50/60 p-5 sm:p-6"><h2 className="text-xl font-bold text-slate-950">Prepare your laptop for sale</h2><p className="mt-3 text-base leading-7 text-slate-600">Record the installed specifications before resetting. Test the screen, keyboard, ports and charging, and describe battery issues or past repairs. Back up your files, sign out of accounts and remove device locks. Share your pincode and review the assessed offer and payment terms before handover.</p><Link href="/blog/prepare-laptop-for-sale" className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm ring-1 ring-blue-200 hover:bg-blue-50">Read the preparation guide</Link></section>
+      <section id="model-questions" className="scroll-mt-24"><h2 className="text-xl font-bold text-slate-950">Frequently asked questions</h2><div className="mt-5 space-y-3">{faqs.map(faq => <details key={faq.question} className="group rounded-2xl border border-slate-200 open:border-primary/25 open:bg-blue-50/30"><summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 text-base font-semibold leading-7 text-slate-900 [&::-webkit-details-marker]:hidden">{faq.question}<ChevronDown className="mt-1 h-5 w-5 shrink-0 text-primary transition-transform group-open:rotate-180" aria-hidden="true" /></summary><p className="px-5 pb-5 text-base leading-7 text-slate-600">{faq.answer}</p></details>)}</div></section>
+    </div>
+  </article>;
+}

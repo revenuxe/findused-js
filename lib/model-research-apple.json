@@ -1,0 +1,2026 @@
+{
+  "apple/macbook-air-11-inch-early-2015": {
+    "overview": "MacBook Air (11-inch, Early 2015) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "4GB / 8GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB SSD options",
+      "Graphics": "Intel HD Graphics 6000",
+      "Display": "11.6-inch LED; 1366 x 768"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "4GB / 8GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel HD Graphics 6000",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "11.6-inch LED",
+        "detail": "1366 x 768"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/112441"
+  },
+  "apple/macbook-air-13-inch-early-2015": {
+    "overview": "MacBook Air (13-inch, Early 2015) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "4GB / 8GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB SSD options",
+      "Graphics": "Intel HD Graphics 6000",
+      "Display": "13.3-inch LED; 1440 x 900"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "4GB / 8GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel HD Graphics 6000",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch LED",
+        "detail": "1440 x 900"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111956"
+  },
+  "apple/macbook-air-13-inch-2017": {
+    "overview": "MacBook Air (13-inch, 2017) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB SSD options",
+      "Graphics": "Intel HD Graphics 6000",
+      "Display": "13.3-inch LED; 1440 x 900"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel HD Graphics 6000",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch LED",
+        "detail": "1440 x 900"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111924"
+  },
+  "apple/macbook-air-retina-13-inch-2018": {
+    "overview": "MacBook Air (Retina, 13-inch, 2018) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB / 1.5TB SSD options",
+      "Graphics": "Intel UHD Graphics 617",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB / 1.5TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel UHD Graphics 617",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111933"
+  },
+  "apple/macbook-air-retina-13-inch-2019": {
+    "overview": "MacBook Air (Retina, 13-inch, 2019) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB / 1TB SSD options",
+      "Graphics": "Intel UHD Graphics 617",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB / 1TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel UHD Graphics 617",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111948"
+  },
+  "apple/macbook-air-retina-13-inch-2020-intel": {
+    "overview": "MacBook Air (Retina, 13-inch, 2020) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i3 / i5 / i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR4X memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Intel Iris Plus Graphics ",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i3 / i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR4X memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Plus Graphics ",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111991"
+  },
+  "apple/macbook-air-13-inch-m2-2022": {
+    "overview": "MacBook Air (M2, 2022) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M2; 8-core CPU options",
+      "Generation": "Apple silicon M2",
+      "RAM": "8GB / 16GB / 24GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 8 / 10-core options, depending on chip",
+      "Display": "13.6-inch Liquid Retina; 2560 x 1664"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M2",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M2",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 24GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "8 / 10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.6-inch Liquid Retina",
+        "detail": "2560 x 1664"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111867"
+  },
+  "apple/macbook-air-13-inch-m3-2024": {
+    "overview": "MacBook Air (13-inch, M3, 2024) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M3; 8-core CPU options",
+      "Generation": "Apple silicon M3",
+      "RAM": "8GB / 16GB / 24GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 8 / 10-core options, depending on chip",
+      "Display": "13.6-inch Liquid Retina; 2560 x 1664"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M3",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M3",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 24GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "8 / 10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.6-inch Liquid Retina",
+        "detail": "2560 x 1664"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/118551"
+  },
+  "apple/macbook-air-15-inch-m3-2024": {
+    "overview": "MacBook Air (15-inch, M3, 2024) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M3; 8-core CPU options",
+      "Generation": "Apple silicon M3",
+      "RAM": "8GB / 16GB / 24GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "15.3-inch Liquid Retina; 2880 x 1864"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M3",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M3",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 24GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.3-inch Liquid Retina",
+        "detail": "2880 x 1864"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/118552"
+  },
+  "apple/macbook-air-13-inch-m4-2025": {
+    "overview": "MacBook Air (13-inch, M4, 2025) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M4; 10-core CPU options",
+      "Generation": "Apple silicon M4",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 8 / 10-core options, depending on chip",
+      "Display": "13.6-inch Liquid Retina; 2560 x 1664"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M4",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M4",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "8 / 10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.6-inch Liquid Retina",
+        "detail": "2560 x 1664"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/122209"
+  },
+  "apple/macbook-air-15-inch-m4-2025": {
+    "overview": "MacBook Air (15-inch, M4, 2025) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M4; 10-core CPU options",
+      "Generation": "Apple silicon M4",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "15.3-inch Liquid Retina; 2880 x 1864"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M4",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M4",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.3-inch Liquid Retina",
+        "detail": "2880 x 1864"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/122210"
+  },
+  "apple/macbook-air-13-inch-m5-2026": {
+    "overview": "MacBook Air (13-inch, M5) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M5; 10-core CPU options",
+      "Generation": "Apple silicon M5",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Integrated Apple GPU; 8 / 10-core options, depending on chip",
+      "Display": "13.6-inch Liquid Retina; 2560 x 1664"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M5",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M5",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "8 / 10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.6-inch Liquid Retina",
+        "detail": "2560 x 1664"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/126320"
+  },
+  "apple/macbook-air-15-inch-m5-2026": {
+    "overview": "MacBook Air (15-inch, M5) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M5; 10-core CPU options",
+      "Generation": "Apple silicon M5",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "15.3-inch Liquid Retina; 2880 x 1864"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M5",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M5",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.3-inch Liquid Retina",
+        "detail": "2880 x 1864"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/126321"
+  },
+  "apple/macbook-pro-retina-13-inch-early-2015": {
+    "overview": "MacBook Pro (Retina, 13-inch, Early 2015) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB / 1TB SSD options",
+      "Graphics": "Intel Iris Graphics 6100",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB / 1TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Graphics 6100",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111959"
+  },
+  "apple/macbook-pro-retina-15-inch-mid-2015": {
+    "overview": "MacBook Pro (Retina, 15-inch, Mid 2015) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB  memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB SSD options",
+      "Graphics": "Intel Iris Pro Graphics / Intel Iris Pro Graphics 2 / Intel Iris Pro Graphics  / AMD Radeon R9 M370X",
+      "Display": "15.4-inch Retina; 2880 x 1800"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB",
+        "detail": " memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Pro Graphics / Intel Iris Pro Graphics 2 / Intel Iris Pro Graphics  / AMD Radeon R9 M370X",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.4-inch Retina",
+        "detail": "2880 x 1800"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111955"
+  },
+  "apple/macbook-pro-13-inch-2016": {
+    "overview": "MacBook Pro (13-inch, 2016, Two Thunderbolt 3 ports) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB SSD options",
+      "Graphics": "Intel Iris Graphics 540 / Intel Iris Graphics 550",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Graphics 540 / Intel Iris Graphics 550",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111999",
+    "additionalSources": [
+      {
+        "label": "MacBook Pro (13-inch, 2016, Four Thunderbolt 3 ports) - Technical Specifications",
+        "url": "https://support.apple.com/en-us/112003"
+      }
+    ]
+  },
+  "apple/macbook-pro-15-inch-2016": {
+    "overview": "MacBook Pro (15-inch, 2016) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Radeon Pro 450 / Intel HD Graphics 530 / Radeon Pro 460 / Radeon Pro 455",
+      "Display": "15.4-inch Retina; 2880 x 1800"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Radeon Pro 450 / Intel HD Graphics 530 / Radeon Pro 460 / Radeon Pro 455",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.4-inch Retina",
+        "detail": "2880 x 1800"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111975"
+  },
+  "apple/macbook-pro-13-inch-2017": {
+    "overview": "MacBook Pro (13-inch, 2017, Two Thunderbolt 3 ports) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; dual-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB / 1TB SSD options",
+      "Graphics": "Intel Iris Plus Graphics 640 / Intel Iris Plus Graphics 650",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB / 1TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Plus Graphics 640 / Intel Iris Plus Graphics 650",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111951",
+    "additionalSources": [
+      {
+        "label": "MacBook Pro (13-inch, 2017, Four Thunderbolt 3 ports) - Technical Specifications",
+        "url": "https://support.apple.com/en-us/111972"
+      }
+    ]
+  },
+  "apple/macbook-pro-15-inch-2017": {
+    "overview": "MacBook Pro (15-inch, 2017) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Radeon Pro 555 / Intel HD Graphics 630 / Radeon Pro 560",
+      "Display": "15.4-inch Retina; 2880 x 1800"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Radeon Pro 555 / Intel HD Graphics 630 / Radeon Pro 560",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.4-inch Retina",
+        "detail": "2880 x 1800"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111947"
+  },
+  "apple/macbook-pro-13-inch-2018": {
+    "overview": "MacBook Pro (13-inch, 2018, Four Thunderbolt 3 ports) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Intel Iris Plus Graphics 655",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Plus Graphics 655",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111925"
+  },
+  "apple/macbook-pro-15-inch-2018": {
+    "overview": "MacBook Pro (15-inch, 2018) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7 / i9; 6 / 8-core options configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB / 32GB DDR4 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Radeon Pro 555X / Intel UHD Graphics 630 / Radeon Pro 560X / Radeon Pro Vega 16 / Radeon Pro Vega 20",
+      "Display": "15.4-inch Retina; 2880 x 1800"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7 / i9",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB",
+        "detail": "DDR4 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Radeon Pro 555X / Intel UHD Graphics 630 / Radeon Pro 560X / Radeon Pro Vega 16 / Radeon Pro Vega 20",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.4-inch Retina",
+        "detail": "2880 x 1800"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111949"
+  },
+  "apple/macbook-pro-13-inch-2019": {
+    "overview": "MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; quad-core configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "8GB / 16GB LPDDR3 memory; options depend on configuration",
+      "Storage": "128GB / 256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Intel Iris Plus Graphics 645 / Intel Iris Plus Graphics 655",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "LPDDR3 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "128GB / 256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Plus Graphics 645 / Intel Iris Plus Graphics 655",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111945",
+    "additionalSources": [
+      {
+        "label": "MacBook Pro (13-inch, 2019, Four Thunderbolt 3 ports) - Technical Specifications",
+        "url": "https://support.apple.com/en-us/111997"
+      }
+    ]
+  },
+  "apple/macbook-pro-15-inch-2019": {
+    "overview": "MacBook Pro (15-inch, 2019) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7 / i9; 6 / 8-core options configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB / 32GB DDR4 memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Radeon Pro 555X / Intel UHD Graphics 630 / Radeon Pro 560X / Radeon Pro Vega 16 / Radeon Pro Vega 20",
+      "Display": "15.4-inch Retina; 2880 x 1800"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7 / i9",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB",
+        "detail": "DDR4 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Radeon Pro 555X / Intel UHD Graphics 630 / Radeon Pro 560X / Radeon Pro Vega 16 / Radeon Pro Vega 20",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "15.4-inch Retina",
+        "detail": "2880 x 1800"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111941"
+  },
+  "apple/macbook-pro-16-inch-intel-2019": {
+    "overview": "MacBook Pro (16-inch, 2019) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i7 / i9; 6 / 8-core options configurations",
+      "Generation": "Intel Core platform (Intel-based Mac)",
+      "RAM": "16GB / 32GB / 64GB DDR4 memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "AMD Radeon Pro 5300M / Intel UHD Graphics 630 / AMD Radeon Pro 5500M / AMD Radeon Pro 5600M",
+      "Display": "16-inch Retina; 3072 x 1920"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i7 / i9",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "Intel Core platform (Intel-based Mac)",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB / 64GB",
+        "detail": "DDR4 memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "AMD Radeon Pro 5300M / Intel UHD Graphics 630 / AMD Radeon Pro 5500M / AMD Radeon Pro 5600M",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16-inch Retina",
+        "detail": "3072 x 1920"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111932"
+  },
+  "apple/macbook-pro-13-inch-intel-2020": {
+    "overview": "MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Intel Core i5 / i7; quad-core configurations",
+      "Generation": "8th / 10th generation Intel Core",
+      "RAM": "8GB / 16GB / 32GB LPDDR3 / LPDDR4X memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Intel Iris Plus Graphics 645 / Intel Iris Plus Graphics",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Intel Core i5 / i7",
+        "detail": "Intel-based Mac configuration"
+      },
+      {
+        "label": "Generation",
+        "value": "8th / 10th generation Intel Core",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 32GB",
+        "detail": "LPDDR3 / LPDDR4X memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "Intel Iris Plus Graphics 645 / Intel Iris Plus Graphics",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111981",
+    "additionalSources": [
+      {
+        "label": "MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports) - Technical Specifications",
+        "url": "https://support.apple.com/en-us/111339"
+      }
+    ]
+  },
+  "apple/macbook-pro-13-inch-m1-2020": {
+    "overview": "MacBook Pro (13-inch, M1, 2020) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M1; 8-core CPU options",
+      "Generation": "Apple silicon M1",
+      "RAM": "8GB / 16GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 8-core options, depending on chip",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M1",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M1",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "8-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111893"
+  },
+  "apple/macbook-pro-14-inch-m1-pro-max-2021": {
+    "overview": "MacBook Pro (14-inch, 2021) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M1 Pro / M1 Max; 8 / 10-core CPU options",
+      "Generation": "Apple silicon M1 Pro / M1 Max",
+      "RAM": "16GB / 32GB / 64GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 14 / 16 / 24 / 32-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M1 Pro / M1 Max",
+        "detail": "8 / 10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M1 Pro / M1 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB / 64GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "14 / 16 / 24 / 32-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111902"
+  },
+  "apple/macbook-pro-16-inch-m1-pro-max-2021": {
+    "overview": "MacBook Pro (16-inch, 2021) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M1 Pro / M1 Max; 10-core CPU options",
+      "Generation": "Apple silicon M1 Pro / M1 Max",
+      "RAM": "16GB / 32GB / 64GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 16 / 24 / 32-core options, depending on chip",
+      "Display": "16.2-inch Liquid Retina XDR; 3456 x 2234; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M1 Pro / M1 Max",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M1 Pro / M1 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB / 64GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "16 / 24 / 32-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16.2-inch Liquid Retina XDR",
+        "detail": "3456 x 2234 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111901"
+  },
+  "apple/macbook-pro-13-inch-m2-2022": {
+    "overview": "MacBook Pro (13-inch, M2, 2022) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M2; 8-core CPU options",
+      "Generation": "Apple silicon M2",
+      "RAM": "8GB / 16GB / 24GB unified memory; options depend on configuration",
+      "Storage": "256GB / 512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "13.3-inch Retina; 2560 x 1600"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M2",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M2",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 24GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "256GB / 512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "13.3-inch Retina",
+        "detail": "2560 x 1600"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111869"
+  },
+  "apple/macbook-pro-14-inch-m2-pro-max-2023": {
+    "overview": "MacBook Pro (14-inch, 2023) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M2 Pro / M2 Max; 10 / 12-core CPU options",
+      "Generation": "Apple silicon M2 Pro / M2 Max",
+      "RAM": "16GB / 32GB / 64GB / 96GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 16 / 19 / 30 / 38-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M2 Pro / M2 Max",
+        "detail": "10 / 12-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M2 Pro / M2 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB / 64GB / 96GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "16 / 19 / 30 / 38-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111340"
+  },
+  "apple/macbook-pro-16-inch-m2-pro-max-2023": {
+    "overview": "MacBook Pro (16-inch, 2023) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M2 Pro / M2 Max; 12-core CPU options",
+      "Generation": "Apple silicon M2 Pro / M2 Max",
+      "RAM": "16GB / 32GB / 64GB / 96GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 19 / 30 / 38-core options, depending on chip",
+      "Display": "16.2-inch Liquid Retina XDR; 3456 x 2234; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M2 Pro / M2 Max",
+        "detail": "12-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M2 Pro / M2 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 32GB / 64GB / 96GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "19 / 30 / 38-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16.2-inch Liquid Retina XDR",
+        "detail": "3456 x 2234 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/111838"
+  },
+  "apple/macbook-pro-14-inch-m3-2023": {
+    "overview": "MacBook Pro (14-inch, M3, Nov 2023) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M3; 8-core CPU options",
+      "Generation": "Apple silicon M3",
+      "RAM": "8GB / 16GB / 24GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M3",
+        "detail": "8-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M3",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB / 16GB / 24GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/117735"
+  },
+  "apple/macbook-pro-14-inch-m3-pro-max-2023": {
+    "overview": "MacBook Pro (14-inch, M3 Pro or M3 Max, Nov 2023) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M3 Pro / M3 Max; 11 / 12 / 14 / 16-core CPU options",
+      "Generation": "Apple silicon M3 Pro / M3 Max",
+      "RAM": "18GB / 36GB / 48GB / 64GB / 96GB / 128GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 14 / 18 / 30 / 40-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M3 Pro / M3 Max",
+        "detail": "11 / 12 / 14 / 16-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M3 Pro / M3 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "18GB / 36GB / 48GB / 64GB / 96GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "14 / 18 / 30 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/117736"
+  },
+  "apple/macbook-pro-16-inch-m3-pro-max-2023": {
+    "overview": "MacBook Pro (16-inch, Nov 2023) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M3 Pro / M3 Max; 12 / 14 / 16-core CPU options",
+      "Generation": "Apple silicon M3 Pro / M3 Max",
+      "RAM": "18GB / 36GB / 48GB / 64GB / 96GB / 128GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 18 / 30 / 40-core options, depending on chip",
+      "Display": "16.2-inch Liquid Retina XDR; 3456 x 2234; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M3 Pro / M3 Max",
+        "detail": "12 / 14 / 16-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M3 Pro / M3 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "18GB / 36GB / 48GB / 64GB / 96GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "18 / 30 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16.2-inch Liquid Retina XDR",
+        "detail": "3456 x 2234 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/117737"
+  },
+  "apple/macbook-pro-14-inch-m4-2024": {
+    "overview": "MacBook Pro (14-inch, M4, 2024) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M4; 10-core CPU options",
+      "Generation": "Apple silicon M4",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M4",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M4",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/121552"
+  },
+  "apple/macbook-pro-14-inch-m4-pro-max-2024": {
+    "overview": "MacBook Pro (14-inch, M4 Pro or M4 Max, 2024) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M4 Pro / M4 Max; 12 / 14 / 16-core CPU options",
+      "Generation": "Apple silicon M4 Pro / M4 Max",
+      "RAM": "24GB / 36GB / 48GB / 64GB / 128GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 16 / 20 / 32 / 40-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M4 Pro / M4 Max",
+        "detail": "12 / 14 / 16-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M4 Pro / M4 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "24GB / 36GB / 48GB / 64GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "16 / 20 / 32 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/121553"
+  },
+  "apple/macbook-pro-16-inch-m4-pro-max-2024": {
+    "overview": "MacBook Pro (16-inch, 2024) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M4 Pro / M4 Max; 14 / 16-core CPU options",
+      "Generation": "Apple silicon M4 Pro / M4 Max",
+      "RAM": "24GB / 36GB / 48GB / 64GB / 128GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 20 / 32 / 40-core options, depending on chip",
+      "Display": "16.2-inch Liquid Retina XDR; 3456 x 2234; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M4 Pro / M4 Max",
+        "detail": "14 / 16-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M4 Pro / M4 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "24GB / 36GB / 48GB / 64GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "20 / 32 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16.2-inch Liquid Retina XDR",
+        "detail": "3456 x 2234 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/121554"
+  },
+  "apple/macbook-pro-14-inch-m5-2025": {
+    "overview": "MacBook Pro (14-inch, M5) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M5; 10-core CPU options",
+      "Generation": "Apple silicon M5",
+      "RAM": "16GB / 24GB / 32GB unified memory; options depend on configuration",
+      "Storage": "512GB / 1TB / 2TB / 4TB SSD options",
+      "Graphics": "Integrated Apple GPU; 10-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M5",
+        "detail": "10-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M5",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB / 24GB / 32GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "512GB / 1TB / 2TB / 4TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "10-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/125405"
+  },
+  "apple/macbook-pro-14-inch-m5-pro-max-2026": {
+    "overview": "MacBook Pro (14-inch, M5 Pro or M5 Max) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M5 Pro / M5 Max; 15 / 18-core CPU options",
+      "Generation": "Apple silicon M5 Pro / M5 Max",
+      "RAM": "24GB / 36GB / 48GB / 64GB / 128GB unified memory; options depend on configuration",
+      "Storage": "1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 16 / 20 / 32 / 40-core options, depending on chip",
+      "Display": "14.2-inch Liquid Retina XDR; 3024 x 1964; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M5 Pro / M5 Max",
+        "detail": "15 / 18-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M5 Pro / M5 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "24GB / 36GB / 48GB / 64GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "16 / 20 / 32 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "14.2-inch Liquid Retina XDR",
+        "detail": "3024 x 1964 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/126318"
+  },
+  "apple/macbook-pro-16-inch-m5-pro-max-2026": {
+    "overview": "MacBook Pro (16-inch, M5 Pro or M5 Max) is offered with the hardware configurations below. Apple's technical specifications describe the available options; match the installed chip, memory and SSD when comparing versions or requesting an assessment.",
+    "specs": {
+      "Processor": "Apple M5 Pro / M5 Max; 18-core CPU options",
+      "Generation": "Apple silicon M5 Pro / M5 Max",
+      "RAM": "24GB / 36GB / 48GB / 64GB / 128GB unified memory; options depend on configuration",
+      "Storage": "1TB / 2TB / 4TB / 8TB SSD options",
+      "Graphics": "Integrated Apple GPU; 20 / 32 / 40-core options, depending on chip",
+      "Display": "16.2-inch Liquid Retina XDR; 3456 x 2234; ProMotion up to 120Hz"
+    },
+    "highlights": [
+      {
+        "label": "Processor",
+        "value": "Apple M5 Pro / M5 Max",
+        "detail": "18-core CPU options"
+      },
+      {
+        "label": "Generation",
+        "value": "Apple silicon M5 Pro / M5 Max",
+        "detail": "Processor family from the technical specification"
+      },
+      {
+        "label": "Memory",
+        "value": "24GB / 36GB / 48GB / 64GB / 128GB",
+        "detail": "unified memory options"
+      },
+      {
+        "label": "Storage",
+        "value": "1TB / 2TB / 4TB / 8TB",
+        "detail": "SSD capacity options"
+      },
+      {
+        "label": "Graphics card",
+        "value": "20 / 32 / 40-core GPU",
+        "detail": "Graphics depend on the configuration"
+      },
+      {
+        "label": "Display",
+        "value": "16.2-inch Liquid Retina XDR",
+        "detail": "3456 x 2234 · up to 120Hz"
+      }
+    ],
+    "strengths": [
+      "Published chip, memory and screen configuration choices"
+    ],
+    "considerations": [
+      "Record installed hardware; available options differ between configurations"
+    ],
+    "source": "https://support.apple.com/en-us/126319"
+  }
+}

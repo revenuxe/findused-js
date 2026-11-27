@@ -3,6 +3,7 @@ import { serviceAreas } from "@/lib/service-areas";
 import type { MetadataRoute } from "next";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { editorialPosts, getEditorialPost } from "@/lib/blog-content";
+import { modelProfiles, modelProfileAliases, modelProfileKey } from "@/lib/model-content";
 
 export const revalidate = 3600;
 
@@ -46,5 +47,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: "https://findused.in/repair", changeFrequency: "weekly", priority: 0.8 },
   ];
 
-  return [...new Map([...staticPages, ...blogEntries].map(entry => [entry.url, entry])).values()];
+  const modelEntries: MetadataRoute.Sitemap = [];
+  try {
+    const [models, series, brands] = await Promise.all([
+      supabase.from("models").select("slug,series_id").eq("active", true)
+        .in("slug", [...Object.keys(modelProfiles), ...Object.keys(modelProfileAliases)].map(key => key.split("/")[1])).abortSignal(AbortSignal.timeout(8000)),
+      supabase.from("series").select("id,slug,brand_id").abortSignal(AbortSignal.timeout(8000)),
+      supabase.from("brands").select("id,slug,category_id").abortSignal(AbortSignal.timeout(8000)),
+    ]);
+    const categories = await supabase.from("categories").select("id,slug").eq("slug", "laptop").abortSignal(AbortSignal.timeout(8000));
+    if (models.error || series.error || brands.error || categories.error) throw new Error("Model sitemap lookup unavailable");
+    for (const model of models.data ?? []) {
+      const family = series.data?.find(row => row.id === model.series_id);
+      const brand = brands.data?.find(row => row.id === family?.brand_id);
+      if (!family?.slug || !brand?.slug || !model.slug || brand.category_id !== categories.data?.[0]?.id || !modelProfiles[modelProfileKey(brand.slug, model.slug)]) continue;
+      modelEntries.push({ url: `https://findused.in/sell/laptop/${brand.slug}/${family.slug}/${model.slug}`, changeFrequency: "monthly", priority: 0.7 });
+    }
+  } catch {
+    console.warn("Sitemap: verified model URLs temporarily unavailable");
+  }
+  return [...new Map([...staticPages, ...blogEntries, ...modelEntries].map(entry => [entry.url, entry])).values()];
 }

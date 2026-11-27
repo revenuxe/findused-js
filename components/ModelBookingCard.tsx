@@ -34,11 +34,11 @@ export function ModelBookingCard({ category, brand, model, modelId, modelImage }
   if (orderNumber) return <Card className="mx-auto max-w-xl overflow-hidden text-center shadow-lg"><div className="bg-gradient-to-br from-primary to-primary px-6 py-8 text-white"><CheckCircle2 className="mx-auto mb-3 h-14 w-14" /><h2 ref={confirmationHeading} tabIndex={-1} className="text-2xl font-bold outline-none">Thank you for your booking!</h2><p className="mt-2 text-primary-foreground">Your pickup request is confirmed.</p></div><div className="p-6"><p className="text-sm text-muted-foreground">Your booking reference</p><div className="mt-2 flex items-center justify-center gap-2"><strong className="rounded-lg border border-primary/20 bg-primary/5 px-4 py-2 font-mono text-lg text-primary">{orderNumber}</strong><Button variant="ghost" size="icon" aria-label="Copy order number" onClick={() => navigator.clipboard.writeText(orderNumber)}><Copy className="h-4 w-4" /></Button></div><div className="mt-6 rounded-xl bg-muted/60 p-4 text-left text-sm"><p className="font-semibold">What happens next?</p><p className="mt-1 text-muted-foreground">Our team will contact you on your mobile number to arrange pickup for your {brand} {model}.</p></div><a href={whatsapp} target="_blank" rel="noreferrer" className="mt-5 block"><Button variant="outline" className="w-full border-primary text-primary hover:bg-primary/5"><ResponsiveImage src="/assets/whatsapp.svg" alt="" className="mr-2 h-5 w-5 rounded bg-primary p-0.5" />Chat on WhatsApp</Button></a></div></Card>;
 
   return (
-    <Card className="mx-auto grid max-w-5xl overflow-hidden rounded-3xl border-slate-200/80 bg-white shadow-[0_16px_60px_-24px_rgba(15,23,42,0.2)] md:grid-cols-[0.95fr_1.05fr]">
-      <section className="flex flex-col border-b border-slate-200/70 bg-gradient-to-br from-slate-50 to-primary/5 p-6 sm:p-8 md:border-b-0 md:border-r md:p-10">
+    <Card className="mx-auto grid max-w-5xl overflow-hidden rounded-3xl border-2 border-primary/25 bg-white shadow-[0_8px_24px_-8px_rgba(15,23,42,0.18),0_24px_56px_-20px_rgba(0,67,255,0.2)] ring-1 ring-white md:grid-cols-[0.95fr_1.05fr]">
+      <section className="flex flex-col border-b border-primary/15 bg-gradient-to-br from-white via-blue-50/70 to-primary/[0.07] p-6 sm:p-8 md:border-b-0 md:border-r md:p-10">
         <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-primary"><span className="h-2 w-2 rounded-full bg-primary" />Your selected device</span>
         <div className="mb-4 mt-5 flex items-center gap-3 sm:mt-6 sm:gap-5">
-          <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/90 bg-white/80 p-2 shadow-sm sm:h-28 sm:w-28">
+          <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-primary/15 bg-white p-2 shadow-md shadow-blue-950/10 sm:h-28 sm:w-28">
             <ResponsiveImage src={image} alt={image === fallbackImage ? `${category} illustration` : deviceName} onError={() => { if (modelImage && image !== fallbackImage) setFailedImage(modelImage); }} className="h-full w-full object-contain drop-shadow-sm" />
           </div>
           <div className="min-w-0 flex-1">
@@ -46,7 +46,7 @@ export function ModelBookingCard({ category, brand, model, modelId, modelImage }
             <h2 className="mt-1.5 break-words text-lg font-semibold leading-snug tracking-tight text-slate-900 [text-wrap:pretty] sm:text-2xl sm:font-bold">{deviceName}</h2>
           </div>
         </div>
-        <p className="text-xs leading-relaxed text-slate-500 sm:text-sm">Ready for its next chapter. Share your details to arrange a pickup at your doorstep.</p>
+        <p className="text-base leading-7 text-slate-600">Ready for its next chapter. Share your details to arrange a pickup at your doorstep.</p>
         <div className="mt-6 flex items-center gap-3 border-t border-slate-200/80 pt-6 md:mt-auto"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-primary"><Truck className="h-5 w-5" /></span><div><p className="text-sm font-semibold text-slate-800">Free doorstep pickup</p><p className="mt-1 text-xs text-slate-500">Our team will call to arrange a convenient time</p></div></div>
       </section>
       <section className="p-6 sm:p-8 md:p-10">

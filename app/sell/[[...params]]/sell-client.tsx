@@ -17,6 +17,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SimpleForm from "@/components/SimpleForm";
 import { ModelBookingCard } from "@/components/ModelBookingCard";
+import ModelOverview from "@/components/ModelOverview";
 import { SellMethodSelector } from "@/components/SellMethodSelector";
 import { supabase } from "@/lib/supabase/client";
 import { Card } from "@/components/ui/card";
@@ -218,7 +219,9 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           <div className="col-span-full py-10 text-center text-sm text-muted-foreground">
             {items.length === 0 ? "No options available." : "No results found."}
           </div>
-        ) : filtered.map((item) => (
+        ) : filtered.map((item) => {
+          const itemImage = item[imageField];
+          return (
           <Link
             key={item.id}
             href={itemHref(item)}
@@ -234,7 +237,7 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           >
             {(item[imageField] || !isBrand) && (
               <div className={isBrand ? "mb-5 flex h-[72px] w-full items-center justify-center" : "mb-3 flex h-24 items-center justify-center rounded-xl bg-primary/[0.04] p-2 sm:h-28"}>
-                <ResponsiveImage src={isBrand ? resolveBrandLogo(item[imageField]!) : item[imageField] || fallbackImage} alt={isBrand ? `${item.name} logo` : item[imageField] ? item.name : `${categorySlug} illustration`} loading="lazy" onError={(event) => { if (!isBrand && event.currentTarget.getAttribute('src') !== fallbackImage) { event.currentTarget.removeAttribute('srcset'); event.currentTarget.src = fallbackImage; } }} className={isBrand ? "max-h-[62px] max-w-[130px] object-contain" : "h-full w-full object-contain"} />
+                <ResponsiveImage src={isBrand ? resolveBrandLogo(itemImage!) : itemImage || fallbackImage} alt={isBrand ? `${item.name} logo` : itemImage ? item.name : `${categorySlug} illustration`} loading="lazy" onError={(event) => { if (!isBrand && event.currentTarget.getAttribute('src') !== fallbackImage) { event.currentTarget.removeAttribute('srcset'); event.currentTarget.src = fallbackImage; } }} className={isBrand ? "max-h-[62px] max-w-[130px] object-contain" : "h-full w-full object-contain"} />
               </div>
             )}
             <p className={isBrand ? "w-full truncate text-center text-[15px] font-medium text-black" : "break-words text-center text-sm font-semibold leading-5 sm:text-base sm:leading-6"} title={item.name}>
@@ -242,7 +245,7 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
             </p>
             {!isBrand && <span className="mt-auto pt-3 text-center text-[11px] font-medium text-primary">{imageField === "image_url" ? "View models →" : "Select device →"}</span>}
           </Link>
-        ))}
+        ); })}
       </div>
     );
   };
@@ -303,7 +306,10 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           </section>}
 
           {!catalogError && !loadingCatalog && !awaitingRoute && step === "booking" && modelObj && brandObj && categorySlug && (
-            <ModelBookingCard key={modelObj.id} category={categorySlug} brand={brandObj.name} model={modelObj.name} modelId={modelObj.id} modelImage={modelObj.image_url || modelObj.thumbnail_url || undefined} />
+            <>
+              <ModelBookingCard key={modelObj.id} category={categorySlug} brand={brandObj.name} model={modelObj.name} modelId={modelObj.id} modelImage={modelObj.thumbnail_url || undefined} />
+              <ModelOverview data={{ ...initialData, routeKey, brand: brandObj, selectedSeries: seriesObj, model: modelObj }} />
+            </>
           )}
           {/* If booking step but objects not yet resolved from URL, show spinner */}
           {!catalogError && step === "booking" && (loadingCatalog || awaitingRoute) && (

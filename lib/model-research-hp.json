@@ -1,0 +1,380 @@
+{
+  "hp/elitebook-840-g5-2018": {
+    "overview": "The HP EliteBook 840 G5 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published 3YH14UC example: Intel Core i7-8650U",
+      "Generation": "8th generation Intel Core in the cited configuration",
+      "RAM": "16GB DDR4-2400; two SO-DIMM slots in cited example",
+      "Storage": "256GB PCIe NVMe SSD in cited example",
+      "Graphics": "Intel UHD Graphics 620",
+      "Display": "14-inch Full HD IPS, 1920 x 1080"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://support.hp.com/us-en/product/product-specs/hp-elitebook-840-g5-notebook-pc/model/18491275?sku=3YH14UC"
+  },
+  "hp/elitebook-840-g6-2019": {
+    "overview": "The HP EliteBook 840 G6 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published HP refurbished configuration: Intel Core i7-8665U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "16GB DDR4-2400 in cited configuration",
+      "Storage": "256GB SSD in cited configuration",
+      "Graphics": "Intel UHD Graphics 620",
+      "Display": "14-inch Full HD touchscreen in cited configuration"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://www.hp.com/us-en/shop/pdp/hp-eb840g6-i7-16gb-256-crtfd-rfrbd-pc-9z7s3u8q-aba"
+  },
+  "hp/elitebook-850-g6-2019": {
+    "overview": "The HP EliteBook 850 G6 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published HP example: Intel Core i5-8265U, four cores",
+      "Generation": "8th generation Intel Core",
+      "RAM": "8GB DDR4-2400 in cited configuration",
+      "Storage": "256GB PCIe NVMe SSD in cited configuration",
+      "Graphics": "Intel UHD Graphics 620",
+      "Display": "15.6-inch Full HD, 1920 x 1080 in cited configuration"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://www.hp.com/gb-en/tech-takes/laptops/use-cases/times-that-call-for-durable-laptops.html"
+  },
+  "hp/probook-440-g8-2020": {
+    "overview": "The HP ProBook 440 G8 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1115G4, i5-1135G7 or i7-1165G7",
+      "Generation": "11th generation Intel Core",
+      "RAM": "DDR4-3200; two SO-DIMM slots; up to 32GB",
+      "Storage": "128GB-1TB PCIe NVMe SSD; selected Intel Optane configurations",
+      "Graphics": "Intel Iris Xe or Intel UHD; optional NVIDIA GeForce MX450 2GB",
+      "Display": "14-inch HD 1366 x 768 or Full HD 1920 x 1080; touch/privacy options"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://www8.hp.com/content/dam/sites/garage-press/press/press-kits/2020/2020-hp-reinvent/hp_probook_440_g8.pdf"
+  },
+  "hp/probook-450-g8-2020": {
+    "overview": "The HP ProBook 450 G8 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1115G4, i5-1135G7 or i7-1165G7",
+      "Generation": "11th generation Intel Core",
+      "RAM": "DDR4-3200; two SO-DIMM slots; up to 32GB",
+      "Storage": "128GB-1TB PCIe NVMe SSD; selected Intel Optane configurations",
+      "Graphics": "Intel Iris Xe or Intel UHD; optional NVIDIA GeForce MX450 2GB",
+      "Display": "15.6-inch HD 1366 x 768 or Full HD 1920 x 1080; touch/privacy options"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://www8.hp.com/content/dam/sites/garage-press/press/press-kits/2020/2020-hp-reinvent/hp_probook_450_g8.pdf"
+  },
+  "hp/elitebook-840-g9-2022": {
+    "overview": "The HP EliteBook 840 G9 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i5-1235U/1245U/1240P/1250P; i7-1255U/1265U/1260P/1270P/1280P",
+      "Generation": "12th generation Intel Core U/P series",
+      "RAM": "8GB-64GB DDR5-4800; two SO-DIMM slots",
+      "Storage": "256GB-2TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Integrated Intel Iris Xe",
+      "Display": "14-inch WUXGA 1920 x 1200; touch and privacy options"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://support.hp.com/hr-en/document/ish_6262387-6262573-16"
+  },
+  "hp/elitebook-840-g11-2024": {
+    "overview": "The HP EliteBook 840 G11 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core Ultra 5 125U/135U/125H/135H; Ultra 7 155U/165U/155H/165H",
+      "Generation": "Intel Core Ultra Series 1",
+      "RAM": "8GB-64GB DDR5-5600; two SO-DIMM slots",
+      "Storage": "256GB-2TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Graphics; Intel Arc on qualifying H-series dual-channel configurations",
+      "Display": "14-inch WUXGA 1920 x 1200 or WQXGA 2560 x 1600 at 120Hz"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://support.hp.com/th-en/document/ish_10275604-10277112-16"
+  },
+  "hp/elitebook-840-g4-2017": {
+    "overview": "The HP EliteBook 840 G4 has the following manufacturer-published configuration options. Match the product number and installed hardware when comparing versions or requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-7100U; i5-7200U/7300U; i7-7500U/7600U",
+      "Generation": "7th generation Intel Core",
+      "RAM": "4GB-32GB DDR4-2400; two accessible slots",
+      "Storage": "Hard-drive and solid-state-drive configurations",
+      "Graphics": "Intel HD Graphics 620",
+      "Display": "14-inch HD 1366 x 768, Full HD 1920 x 1080 or QHD 2560 x 1440"
+    },
+    "strengths": [
+      "Published configuration choices help identify the device"
+    ],
+    "considerations": [
+      "Specifications vary by product number and region; disclose upgrades"
+    ],
+    "source": "https://h10032.www1.hp.com/ctg/Manual/c05357618.pdf"
+  },
+  "hp/elitebook-840-g7-2020": {
+    "overview": "The HP EliteBook 840 G7 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i5-10210U/10310U; i7-10510U/10610U/10710U/10810U",
+      "Generation": "10th generation Intel Core",
+      "RAM": "DDR4-2666; two SO-DIMM slots; up to 64GB",
+      "Storage": "128GB SATA SSD; 256GB-1TB PCIe NVMe SSD options",
+      "Graphics": "Integrated Intel UHD Graphics",
+      "Display": "14-inch Full HD display configurations"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/ec-es/document/c06692748",
+    "additionalSources": [
+      {
+        "label": "HP EliteBook 840 G7 service guide",
+        "url": "https://kaas.hpcloud.hp.com/pdf-public/pdf_12437502_en-US-1.pdf"
+      }
+    ]
+  },
+  "hp/elitebook-840-g8-2021": {
+    "overview": "The HP EliteBook 840 G8 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published options include Intel Core i5-1135G7 and i7-1165G7",
+      "Generation": "11th generation Intel Core",
+      "RAM": "DDR4-3200; up to 64GB",
+      "Storage": "128GB-2TB M.2 PCIe NVMe SSD options; selected Optane configurations",
+      "Graphics": "Intel Iris Xe with supported Core i5/i7 and dual-channel memory",
+      "Display": "14-inch Full HD panel configurations"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/hu-hu/document/c06978058?fallbackLocale=us-en&validated=true"
+  },
+  "hp/elitebook-840-g10-2023": {
+    "overview": "The HP EliteBook 840 G10 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i5-1335U/1345U/1340P/1350P; i7-1355U/1365U/1360P/1370P",
+      "Generation": "13th generation Intel Core U/P series",
+      "RAM": "DDR5-4800/5200 options; two SO-DIMM slots; up to 64GB",
+      "Storage": "256GB-2TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Iris Xe with supported Core i5/i7 and dual-channel memory; otherwise UHD",
+      "Display": "14-inch WUXGA 1920 x 1200 or WQXGA 2560 x 1600; 120Hz on selected panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/ph-en/document/ish_7775077-7775121-16"
+  },
+  "hp/elitebook-850-g8-2021": {
+    "overview": "The HP EliteBook 850 G8 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published options include Intel Core i5-1135G7 and i7-1165G7",
+      "Generation": "11th generation Intel Core",
+      "RAM": "DDR4-3200; up to 64GB",
+      "Storage": "256GB-2TB PCIe NVMe SSD; selected Intel Optane configurations",
+      "Graphics": "Intel Iris Xe with supported dual-channel configurations; optional NVIDIA GeForce MX450",
+      "Display": "15.6-inch Full HD 1920 x 1080 display configurations"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/ro-en/document/c06973781",
+    "additionalSources": [
+      {
+        "label": "HP EliteBook 850 G8 datasheet",
+        "url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c07044243"
+      }
+    ]
+  },
+  "hp/probook-440-g9-2022": {
+    "overview": "The HP ProBook 440 G9 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1215U, i5-1235U/1240P, i7-1255U/1260P; Pentium 8505/Celeron 7305 options",
+      "Generation": "12th generation Intel Core options; Pentium/Celeron variants also listed",
+      "RAM": "4GB-32GB DDR4-3200; two SO-DIMM slots",
+      "Storage": "128GB-1TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Iris Xe or UHD; optional NVIDIA GeForce MX570",
+      "Display": "14-inch HD 1366 x 768 or Full HD 1920 x 1080; selected touch/privacy panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/rs-en/document/ish_5999031-5999203-16"
+  },
+  "hp/probook-450-g9-2022": {
+    "overview": "The HP ProBook 450 G9 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1215U, i5-1235U/1240P, i7-1255U/1260P; Pentium 8505/Celeron 7305 options",
+      "Generation": "12th generation Intel Core options; Pentium/Celeron variants also listed",
+      "RAM": "4GB-32GB DDR4-3200; two SO-DIMM slots",
+      "Storage": "128GB-1TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Iris Xe or UHD; optional NVIDIA GeForce MX570",
+      "Display": "15.6-inch HD 1366 x 768 or Full HD 1920 x 1080; selected touchscreen panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/in-en/document/ish_5999155-5999207-16"
+  },
+  "hp/probook-440-g10-2023": {
+    "overview": "The HP ProBook 440 G10 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1315U, i5-1335U/1340P, i7-1355U/1360P; Intel U300 option",
+      "Generation": "13th generation Intel Core options; Intel U300 variant also listed",
+      "RAM": "4GB-32GB DDR4-3200; two SO-DIMM slots",
+      "Storage": "128GB-1TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Iris Xe with supported dual-channel configurations or UHD; optional GeForce RTX 2050 4GB",
+      "Display": "14-inch HD 1366 x 768 or Full HD 1920 x 1080; selected touch panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/gb-en/document/ish_7795769-7795857-16"
+  },
+  "hp/probook-450-g10-2023": {
+    "overview": "The HP ProBook 450 G10 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Intel Core i3-1315U, i5-1335U/1345U/1340P, i7-1355U/1360P; Intel U300 option",
+      "Generation": "13th generation Intel Core options; Intel U300 variant also listed",
+      "RAM": "4GB-32GB DDR4-3200; two SO-DIMM slots",
+      "Storage": "128GB-1TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Intel Iris Xe with supported dual-channel configurations or UHD; optional GeForce RTX 2050 4GB",
+      "Display": "15.6-inch HD 1366 x 768, Full HD 1920 x 1080 or QHD 2560 x 1440"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://support.hp.com/us-en/document/ish_7795886-7795930-16"
+  },
+  "hp/elitebook-830-g5-2018": {
+    "overview": "The HP EliteBook 830 G5 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published Japanese options include Core i3-8130U, i5-7200U and i7-8550U",
+      "Generation": "7th or 8th generation Intel Core, depending on CPU",
+      "RAM": "4GB-32GB DDR4; two SO-DIMM slots; speed depends on CPU",
+      "Storage": "128GB SATA SSD; 256GB-1TB PCIe NVMe SSD options",
+      "Graphics": "Intel HD Graphics 620 or UHD Graphics 620",
+      "Display": "13.3-inch Full HD IPS, 1920 x 1080; selected privacy panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/specs/830g5_cto.pdf"
+  },
+  "hp/elitebook-830-g6-2019": {
+    "overview": "The HP EliteBook 830 G6 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published Japanese configurations: Intel Core i5-8265U or i7-8565U",
+      "Generation": "8th generation Intel Core",
+      "RAM": "8GB or 16GB DDR4-2400 in cited examples; maximum 32GB; two SO-DIMM slots",
+      "Storage": "256GB or 512GB M.2 SSD in cited configurations",
+      "Graphics": "Intel UHD Graphics 620",
+      "Display": "13.3-inch Full HD IPS, 1920 x 1080"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/specs/830g6_bto.pdf",
+    "additionalSources": [
+      {
+        "label": "HP EliteBook 830 G6 configuration sheet",
+        "url": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/specs/830g6_cto.pdf"
+      }
+    ]
+  },
+  "hp/elitebook-830-g7-2020": {
+    "overview": "The HP EliteBook 830 G7 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published Japanese configurations: Intel Core i5-10210U",
+      "Generation": "10th generation Intel Core",
+      "RAM": "8GB DDR4-2666 in cited configurations; two slots; up to 64GB",
+      "Storage": "256GB M.2 PCIe NVMe SSD in cited configurations",
+      "Graphics": "Integrated Intel UHD Graphics",
+      "Display": "13.3-inch Full HD, 1920 x 1080"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/specs/830g7_bto.pdf"
+  },
+  "hp/elitebook-830-g8-2021": {
+    "overview": "The HP EliteBook 830 G8 is offered in the manufacturer-published configurations below. CPU, installed memory, drive capacity and panel can vary, so compare the complete product number before requesting a resale assessment.",
+    "specs": {
+      "Processor": "Published Japanese options: Intel Core i5-1135G7/1145G7 and i7-1165G7",
+      "Generation": "11th generation Intel Core",
+      "RAM": "8GB-64GB DDR4-3200; two SO-DIMM slots",
+      "Storage": "256GB, 512GB or 1TB M.2 PCIe NVMe SSD options",
+      "Graphics": "Integrated Intel Iris Xe in cited dual-channel configurations",
+      "Display": "13.3-inch Full HD, 1920 x 1080; selected privacy panels"
+    },
+    "strengths": [
+      "Published configuration options help distinguish versions"
+    ],
+    "considerations": [
+      "Check the complete product number and disclose hardware upgrades"
+    ],
+    "source": "https://jp.ext.hp.com/content/dam/jp-ext-hp-com/jp/ja/ec/lib/products/portables/specs/elitebook_830_g8_cto.pdf"
+  }
+}
