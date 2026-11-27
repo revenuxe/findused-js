@@ -35,22 +35,49 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            name: "FindUsed",
-            url: "https://findused.in",
-
-          }),
-        }}
-      />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: homeFaqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) }).replace(/</g, "\\u003c") }} />
-      <HomeClient />
-    </>
-  );
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://findused.in/#website",
+        name: "FindUsed",
+        url: "https://findused.in/",
+        description: "Buy and sell used items in Bangalore with FindUsed.",
+        inLanguage: "en-IN",
+        publisher: { "@id": "https://findused.in/#organization" },
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://findused.in/#webpage",
+        url: "https://findused.in/",
+        name: "Buy & Sell Used Items in Bangalore | FindUsed",
+        description: metadata.description,
+        isPartOf: { "@id": "https://findused.in/#website" },
+        about: { "@id": "https://findused.in/#organization" },
+        inLanguage: "en-IN",
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          contentUrl: "https://findused.in/assets/findused-studio-hero.webp",
+          width: 1122,
+          height: 1402,
+        },
+        hasPart: { "@id": "https://findused.in/#faq" },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://findused.in/#faq",
+        isPartOf: { "@id": "https://findused.in/#webpage" },
+        mainEntity: homeFaqs.map(({ question, answer }) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer },
+        })),
+      },
+    ],
+  };
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
+    <HomeClient />
+  </>;
 }

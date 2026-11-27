@@ -73,7 +73,7 @@ export default function RootLayout({
   return (
     <html lang="en-IN">
       <head>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "FindUsed", url: "https://findused.in", logo: "https://findused.in/assets/findused-logo.webp", email: businessContact.email, telephone: businessContact.phone, address: businessPostalAddress, contactPoint: { "@type": "ContactPoint", telephone: businessContact.phone, email: businessContact.email, contactType: "customer service", areaServed: "IN", availableLanguage: ["English", "Hindi"] } }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", "@id": "https://findused.in/#organization", name: "FindUsed", url: "https://findused.in", logo: "https://findused.in/assets/findused-logo.webp", email: businessContact.email, telephone: businessContact.phone, address: businessPostalAddress, contactPoint: { "@type": "ContactPoint", telephone: businessContact.phone, email: businessContact.email, contactType: "customer service", areaServed: "IN", availableLanguage: ["English", "Hindi"] } }) }} />
         {/* Enable only when a real measurement ID is configured. */}
         {analyticsEnabled && <>
         <Script

@@ -81,6 +81,19 @@ if (fs.existsSync(buildRoot + '/index.html')) {
     }
   }
   walk(buildRoot);
+  const home = fs.readFileSync(path.join(buildRoot, 'index.html'), 'utf8');
+  const entities = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
+    .flatMap(match => { const data = JSON.parse(match[1]); return data['@graph'] || [data]; });
+  const website = entities.find(entity => entity['@type'] === 'WebSite');
+  const webpage = entities.find(entity => entity['@type'] === 'WebPage');
+  const organization = entities.find(entity => entity['@type'] === 'Organization');
+  const faq = entities.find(entity => entity['@type'] === 'FAQPage');
+  assert.equal(website.publisher['@id'], organization['@id'], 'Website publisher identity');
+  assert.equal(webpage.isPartOf['@id'], website['@id'], 'Homepage website identity');
+  assert.equal(webpage.hasPart['@id'], faq['@id'], 'Homepage FAQ identity');
+  const { homeFaqs } = load('lib/home-content.ts');
+  assert.deepEqual(faq.mainEntity.map(item => ({ question: item.name, answer: item.acceptedAnswer.text })), homeFaqs, 'FAQ schema must match the UI content source');
+  assert.ok(home.includes('findused-studio-hero-480.webp'), 'Responsive hero source missing');
   const xml = fs.readFileSync(buildRoot + '/sitemap.xml.body', 'utf8');
   const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
   assert.ok(urls.length > 30);

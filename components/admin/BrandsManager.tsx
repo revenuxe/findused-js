@@ -1,5 +1,7 @@
 "use client";
 
+import { optimizeImageUpload } from "@/lib/optimize-image-upload";
+
 import { useEffect, useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/lib/supabase/client";
@@ -66,12 +68,13 @@ export function BrandsManager() {
   });
 
   const uploadImage = async (file: File, brandId: string) => {
-    const fileExt = file.name.split(".").pop();
+    const optimized = await optimizeImageUpload(file, 512, 0.92);
+    const fileExt = optimized.name.split(".").pop();
     const filePath = `${brandId}-${Date.now()}.${fileExt}`;
 
     const { error: uploadError } = await supabase.storage
       .from("brand-logos")
-      .upload(filePath, file);
+      .upload(filePath, optimized, { contentType: optimized.type, cacheControl: "31536000" });
 
     if (uploadError) throw uploadError;
 

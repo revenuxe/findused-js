@@ -1,5 +1,8 @@
 "use client";
 
+import ResponsiveImage from "@/components/ResponsiveImage";
+
+
 import { useEffect, useLayoutEffect, useState, useMemo } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { Laptop, Monitor, Search } from "lucide-react";
@@ -231,7 +234,7 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           >
             {(item[imageField] || !isBrand) && (
               <div className={isBrand ? "mb-5 flex h-[72px] w-full items-center justify-center" : "mb-3 flex h-24 items-center justify-center rounded-xl bg-primary/[0.04] p-2 sm:h-28"}>
-                <img src={isBrand ? resolveBrandLogo(item[imageField]!) : item[imageField] || fallbackImage} alt={isBrand ? `${item.name} logo` : item[imageField] ? item.name : `${categorySlug} illustration`} loading="lazy" onError={(event) => { if (!isBrand && event.currentTarget.getAttribute('src') !== fallbackImage) event.currentTarget.src = fallbackImage; }} className={isBrand ? "max-h-[62px] max-w-[130px] object-contain" : "h-full w-full object-contain"} />
+                <ResponsiveImage src={isBrand ? resolveBrandLogo(item[imageField]!) : item[imageField] || fallbackImage} alt={isBrand ? `${item.name} logo` : item[imageField] ? item.name : `${categorySlug} illustration`} loading="lazy" onError={(event) => { if (!isBrand && event.currentTarget.getAttribute('src') !== fallbackImage) { event.currentTarget.removeAttribute('srcset'); event.currentTarget.src = fallbackImage; } }} className={isBrand ? "max-h-[62px] max-w-[130px] object-contain" : "h-full w-full object-contain"} />
               </div>
             )}
             <p className={isBrand ? "w-full truncate text-center text-[15px] font-medium text-black" : "break-words text-center text-sm font-semibold leading-5 sm:text-base sm:leading-6"} title={item.name}>
@@ -248,14 +251,10 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className={step === "method" ? "flex-1 bg-muted/20 pb-10 pt-3 sm:pt-6 md:py-10" : "flex-1 bg-muted/20 py-10"}>
+      <main className={step === "method" ? "flex-1 bg-muted/20 pb-10 pt-3 sm:pt-6 md:py-10" : "flex-1 bg-muted/20 py-6 sm:py-10"}>
         <div className="container max-w-7xl px-4">
-          {step !== "booking" && <div className={step === "method" ? "sr-only" : "mb-8 text-center"}>
+          {step !== "booking" && <div className={step === "method" ? "sr-only" : "mb-5 text-center sm:mb-6"}>
             <h1 className={step === "method" ? "mx-auto max-w-xl text-balance text-2xl font-bold leading-tight sm:text-3xl" : "text-3xl font-bold"}>{seoCopy.heading}</h1>
-            {step !== "method" && <>
-              <p className="mx-auto mt-3 max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
-              <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
-            </>}
           </div>}
 
           {catalogError && <section role="alert" className="mx-auto mb-6 max-w-xl rounded-2xl border bg-card p-6 text-center"><h2 className="text-xl font-semibold">Let’s get your device selected</h2><p className="mt-3 text-sm leading-6 text-muted-foreground">{catalogError}</p><div className="mt-5 flex flex-wrap justify-center gap-3"><button type="button" className="rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground" onClick={() => setRetryCount(count => count + 1)}>Try again</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={() => { setStepOverride(null); setCatalog(true); router.push(categorySlug ? "/sell/" + categorySlug : "/sell"); }}>Choose another device</button><button type="button" className="rounded-xl border px-4 py-3 text-sm font-semibold" onClick={onForm}>Request a callback</button></div></section>}
@@ -274,11 +273,6 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
           {step === "method" && categorySlug && (
             <SellMethodSelector category={categorySlug} onEvaluate={onEvaluate} onForm={onForm} />
           )}
-
-          {step === "method" && <div className="mx-auto mt-8 max-w-3xl text-center">
-            <p className="mx-auto max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
-            <p className="mt-4 text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
-          </div>}
 
           {step === "method" && brands.length > 0 && <nav aria-label="Browse device brands" className="mt-8 rounded-2xl border bg-card p-5"><h2 className="text-lg font-semibold">Browse {categorySlug} brands</h2><div className="mt-4 flex flex-wrap gap-3">{brands.map(brand => <Link key={brand.id} href={`/sell/${categorySlug}/${brand.slug}`} className="rounded-xl border px-4 py-2 text-sm text-primary hover:bg-primary/5">{brand.name}</Link>)}</div></nav>}
           {step === "brand" && (
@@ -302,6 +296,11 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
               {catalogCards(models, pickModel, "thumbnail_url", loadingModels)}
             </section>
           )}
+
+          {step !== "booking" && <section aria-label="Selling information" className="mx-auto mt-10 max-w-3xl border-t border-border/60 pt-6 text-left sm:mt-12">
+            <p className="text-base leading-7 text-muted-foreground">{seoCopy.description}</p>
+            <p className="mt-3 text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>
+          </section>}
 
           {!catalogError && !loadingCatalog && !awaitingRoute && step === "booking" && modelObj && brandObj && categorySlug && (
             <ModelBookingCard key={modelObj.id} category={categorySlug} brand={brandObj.name} model={modelObj.name} modelId={modelObj.id} modelImage={modelObj.image_url || modelObj.thumbnail_url || undefined} />

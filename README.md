@@ -61,3 +61,7 @@ the hosted Supabase project. After deployment, verify `/robots.txt` and
 `/sitemap.xml`, and submit the new sitemap in the site's search console.
 Existing contact email addresses remain in place until a replacement mailbox
 is provided.
+
+### Image optimization
+
+Run `npm run images:optimize` for new local raster assets and `npm run images:check` to verify WebP formats, transparency, and image references. The size report is saved in `docs/image-optimization.json`. Hero images include mobile variants; admin raster uploads are resized and converted to WebP before Storage upload. SVGs and the ICO favicon retain their native formats. Supported external raster images use the Next.js optimizer; custom external hosts render directly for compatibility.

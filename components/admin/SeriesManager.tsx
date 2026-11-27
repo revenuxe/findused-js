@@ -1,5 +1,7 @@
 "use client";
 
+import { optimizeImageUpload } from "@/lib/optimize-image-upload";
+
 import { useEffect, useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/lib/supabase/client";
@@ -72,12 +74,13 @@ export function SeriesManager() {
   });
 
   const uploadImage = async (file: File, seriesId: string) => {
-    const fileExt = file.name.split(".").pop();
+    const optimized = await optimizeImageUpload(file, 1024, 0.84);
+    const fileExt = optimized.name.split(".").pop();
     const filePath = `${seriesId}-${Date.now()}.${fileExt}`;
 
     const { error: uploadError } = await supabase.storage
       .from("series-images")
-      .upload(filePath, file);
+      .upload(filePath, optimized, { contentType: optimized.type, cacheControl: "31536000" });
 
     if (uploadError) throw uploadError;
 

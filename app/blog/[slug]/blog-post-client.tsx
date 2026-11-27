@@ -1,5 +1,8 @@
 "use client";
 
+import ResponsiveImage from "@/components/ResponsiveImage";
+
+
 import { useEffect, useRef, useState } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -85,7 +88,7 @@ export function BlogPostClient({ post, relatedPosts = [] }: { post: BlogPost; re
                 h1: ({ children }) => <h2>{children}</h2>,
                 h2: ({ children }) => <h2 id={section?.id}>{children}</h2>,
                 a: ({ href, children }) => href?.startsWith('/') && !href.startsWith('//') ? <Link href={href}>{children}</Link> : <a href={href} rel="noopener noreferrer">{children}</a>,
-                img: ({ src, alt }) => <img src={src} alt={alt || ''} loading="lazy" className="my-8 h-auto max-w-full rounded-xl" />,
+                img: ({ src, alt }) => <ResponsiveImage src={src || ""} sizes="(max-width: 768px) 100vw, 768px" alt={alt || ''} loading="lazy" className="my-8 h-auto max-w-full rounded-xl" />,
                 table: ({ children }) => <div className="overflow-x-auto"><table>{children}</table></div>,
               }}>{block}</ReactMarkdown></div>
             </div>; })}

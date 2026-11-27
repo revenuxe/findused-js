@@ -1,0 +1,120 @@
+{
+  "assets": [
+    {
+      "source": "public\\assets\\findused-editorial-hero.png",
+      "output": "public\\assets\\findused-editorial-hero.webp",
+      "beforeBytes": 2099391,
+      "afterBytes": 91980,
+      "alpha": false,
+      "width": 1122
+    },
+    {
+      "output": "public\\assets\\findused-editorial-hero-480.webp",
+      "afterBytes": 23954,
+      "width": 480,
+      "variant": true
+    },
+    {
+      "output": "public\\assets\\findused-editorial-hero-768.webp",
+      "afterBytes": 48460,
+      "width": 768,
+      "variant": true
+    },
+    {
+      "source": "public\\assets\\findused-logo.webp",
+      "output": "public\\assets\\findused-logo.webp",
+      "beforeBytes": 30628,
+      "afterBytes": 30628,
+      "alpha": true,
+      "width": 1148
+    },
+    {
+      "source": "public\\assets\\findused-studio-hero.png",
+      "output": "public\\assets\\findused-studio-hero.webp",
+      "beforeBytes": 1580927,
+      "afterBytes": 43076,
+      "alpha": false,
+      "width": 1122
+    },
+    {
+      "output": "public\\assets\\findused-studio-hero-480.webp",
+      "afterBytes": 13650,
+      "width": 480,
+      "variant": true
+    },
+    {
+      "output": "public\\assets\\findused-studio-hero-768.webp",
+      "afterBytes": 25606,
+      "width": 768,
+      "variant": true
+    },
+    {
+      "source": "public\\assets\\hulumart-icon.png",
+      "output": "public\\assets\\hulumart-icon.webp",
+      "beforeBytes": 9103,
+      "afterBytes": 2066,
+      "alpha": false,
+      "width": 128
+    },
+    {
+      "source": "public\\assets\\hulumart-logo.png",
+      "output": "public\\assets\\hulumart-logo.webp",
+      "beforeBytes": 70382,
+      "afterBytes": 12710,
+      "alpha": true,
+      "width": 640
+    },
+    {
+      "source": "public\\assets\\laptop_logo.webp",
+      "output": "public\\assets\\laptop_logo.webp",
+      "beforeBytes": 21792,
+      "afterBytes": 21792,
+      "alpha": true,
+      "width": 1080
+    },
+    {
+      "source": "public\\assets\\repair-laptop-cutout.webp",
+      "output": "public\\assets\\repair-laptop-cutout.webp",
+      "beforeBytes": 139288,
+      "afterBytes": 55256,
+      "alpha": true,
+      "width": 768
+    },
+    {
+      "source": "public\\assets\\sell-desktop-cutout.webp",
+      "output": "public\\assets\\sell-desktop-cutout.webp",
+      "beforeBytes": 94464,
+      "afterBytes": 42394,
+      "alpha": true,
+      "width": 768
+    },
+    {
+      "source": "public\\assets\\sell-laptop-cutout.webp",
+      "output": "public\\assets\\sell-laptop-cutout.webp",
+      "beforeBytes": 84036,
+      "afterBytes": 38306,
+      "alpha": true,
+      "width": 768
+    },
+    {
+      "source": "public\\assets\\sell-methods.png",
+      "output": "public\\assets\\sell-methods.webp",
+      "beforeBytes": 1083665,
+      "afterBytes": 17444,
+      "alpha": false,
+      "width": 1280
+    },
+    {
+      "output": "public\\assets\\findused-logo-480.webp",
+      "afterBytes": 15930,
+      "width": 480,
+      "variant": true
+    }
+  ],
+  "notes": {
+    "svg": "Kept as vectors for sharp rendering and smaller files.",
+    "ico": "The supplied favicon is retained in its browser-compatible format.",
+    "avif": "The unused legacy AVIF logo is already small and is retained for compatibility.",
+    "externalImages": "Supported public hosts use responsive Next.js WebP delivery. Custom external hosts render their original format."
+  }
+}
