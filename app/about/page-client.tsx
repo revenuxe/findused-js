@@ -35,10 +35,10 @@ export const PageClient = () => {
           <section className="py-16 md:py-24 bg-gradient-to-br from-primary/5 to-secondary/5">
             <div className="container">
               <div className="max-w-3xl mx-auto text-center">
-                <h1 className="text-4xl md:text-5xl font-bold mb-6">About Hulumart</h1>
+                <h1 className="text-4xl md:text-5xl font-bold mb-6">About FindUsed</h1>
                 <p className="text-lg text-muted-foreground mb-8">
                   We have been in business for 7 years, serving 500+ happy customers and selling more than 1000+ units.
-                  Hulumart is trusted for quality, affordability, and customer satisfaction in refurbished and used laptops.
+                  FindUsed is trusted for quality, affordability, and customer satisfaction in refurbished and used laptops.
                 </p>
               </div>
             </div>
@@ -68,7 +68,7 @@ export const PageClient = () => {
                 <h2 className="text-3xl font-bold mb-6">Our Story</h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Founded in 2018, Hulumart began with a simple mission: to make quality technology accessible to everyone.
+                    Founded in 2018, FindUsed began with a simple mission: to make quality technology accessible to everyone.
                     We help customers explore refurbished and pre-owned laptops and desktops.
                   </p>
                   <p>
@@ -131,7 +131,7 @@ export const PageClient = () => {
                 <Card className="border-primary/10 bg-card/30 backdrop-blur-sm inline-block">
                   <CardContent className="px-6 py-6 sm:px-8">
                     <h2 className="text-lg font-semibold sm:text-xl">A venture of Revenuxe</h2>
-                    <p className="mt-2 text-sm text-muted-foreground">Hulumart is a Revenuxe venture.</p>
+                    <p className="mt-2 text-sm text-muted-foreground">FindUsed is a Revenuxe venture.</p>
                       <a
                         href="https://www.revenuxe.com"
                         target="_blank"

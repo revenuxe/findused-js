@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return { title: 'Blog Post Not Found', robots: { index: false } };
   const title = post.meta_title || post.title;
   const description = post.meta_description || post.excerpt;
-  const url = `https://www.hulumart.com/blog/${post.slug}`;
+  const url = `https://findused.in/blog/${post.slug}`;
   return {
     title: { absolute: title }, description, keywords: post.keywords || [], alternates: { canonical: url },
     openGraph: { type: 'article', title, description, url, publishedTime: post.created_at || undefined, modifiedTime: post.updated_at || undefined, images: post.featured_image ? [{ url: post.featured_image }] : [] },

@@ -1,5 +1,6 @@
 "use client";
 
+import { businessAddress } from "@/lib/business-address";
 
 
 import Link from "next/link";
@@ -20,7 +21,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">1. Introduction</h2>
                 <p>
-                  At Hulumart, we are committed to protecting your privacy and personal information. This Privacy Policy explains
+                  At FindUsed, we are committed to protecting your privacy and personal information. This Privacy Policy explains
                   how we collect, use, store, and protect your data when you use our services.
                 </p>
               </section>
@@ -116,7 +117,7 @@ export const PageClient = () => {
                   <li><strong>Withdraw Consent:</strong> Opt-out of marketing communications</li>
                 </ul>
                 <p className="mt-4">
-                  Our communication channels are currently offline. Please check back for updates.
+                  To exercise these rights, please contact us at findusedstore@gmail.com
                 </p>
               </section>
 
@@ -166,7 +167,8 @@ export const PageClient = () => {
                   If you have questions or concerns about this Privacy Policy or our data practices, please <Link href="/contact" className="text-primary hover:underline">contact us</Link>:
                 </p>
                 <p className="mt-2">
-                  We are currently offline and are not accepting enquiries. We will be back soon.
+                  <strong>Email:</strong> findusedstore@gmail.com<br />
+                  <strong>Address:</strong> {businessAddress.full}
                 </p>
               </section>
 
@@ -190,4 +192,3 @@ export const PageClient = () => {
     </>
   );
 };
-

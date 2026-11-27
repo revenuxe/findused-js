@@ -138,10 +138,11 @@ export function DeviceSearch() {
         <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
         <Input
           type="text"
-          placeholder="Search for your device brand, model..."
+          aria-label="Search for your device brand or model"
+          placeholder="Search brand or model"
           value={searchQuery}
           onChange={(e) => handleSearch(e.target.value)}
-          className="w-full pl-12 pr-4 py-6 text-lg rounded-xl border-2 focus:border-primary"
+          className="h-[52px] w-full rounded-xl border bg-card py-6 pl-12 pr-4 text-base focus:border-primary sm:text-base"
         />
       </div>
 
@@ -187,7 +188,7 @@ export function DeviceSearch() {
           <Link
             key={brand.slug}
             href={`/sell/laptop/${brand.slug}`}
-            className="flex min-h-[92px] flex-col items-center justify-center gap-3 rounded-[20px] border border-blue-100 bg-white px-2 py-3 text-center text-[11px] font-medium text-slate-900 shadow-[0_3px_8px_-4px_rgba(15,23,42,0.2)] transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-slate-900 active:border-blue-400 active:bg-blue-100 active:text-slate-900 focus-visible:bg-blue-50 focus-visible:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-600 sm:min-h-[100px] sm:text-xs"
+            className="flex min-h-[92px] flex-col items-center justify-center gap-3 rounded-[20px] border border-primary/15 bg-white px-2 py-3 text-center text-[11px] font-medium text-slate-900 shadow-[0_3px_8px_-4px_rgba(15,23,42,0.2)] transition-colors hover:border-primary/40 hover:bg-accent hover:text-slate-900 active:border-primary/60 active:bg-primary/10 active:text-slate-900 focus-visible:bg-accent focus-visible:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring sm:min-h-[100px] sm:text-xs"
           >
             <img
               src={brand.logo_url}

@@ -1,5 +1,6 @@
 "use client";
 
+import { businessAddress } from "@/lib/business-address";
 
 
 import Link from "next/link";
@@ -20,7 +21,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">1. Introduction</h2>
                 <p>
-                  Welcome to Hulumart. By accessing or using our services, you agree to be bound by these Terms and Conditions.
+                  Welcome to FindUsed. By accessing or using our services, you agree to be bound by these Terms and Conditions.
                   Please read them carefully before using our platform.
                 </p>
               </section>
@@ -28,7 +29,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">2. Services</h2>
                 <p>
-                  Hulumart provides a platform for buying and selling used, refurbished, and pre-owned laptops and desktops.
+                  FindUsed provides a platform for buying and selling used, refurbished, and pre-owned laptops and desktops.
                   We facilitate transactions between sellers and buyers, offering price quotes, pickup services, and payment processing.
                 </p>
               </section>
@@ -45,7 +46,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">4. Warranties</h2>
                 <p>
-                  All refurbished devices sold by Hulumart come with a limited warranty covering hardware defects. The warranty
+                  All refurbished devices sold by FindUsed come with a limited warranty covering hardware defects. The warranty
                   period and coverage details are specified at the time of purchase. Warranty does not cover:
                 </p>
                 <ul className="list-disc pl-6 space-y-2">
@@ -59,7 +60,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">5. Returns & Refunds</h2>
                 <p>
-                  For devices purchased from Hulumart, we offer a 7-day return policy from the date of delivery, subject to:
+                  For devices purchased from FindUsed, we offer a 7-day return policy from the date of delivery, subject to:
                 </p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>Device must be in original condition with all accessories</li>
@@ -75,7 +76,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">6. Seller Responsibilities</h2>
                 <p>
-                  When selling a device through Hulumart, sellers must:
+                  When selling a device through FindUsed, sellers must:
                 </p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>Provide accurate information about the device condition</li>
@@ -97,7 +98,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">8. Limitation of Liability</h2>
                 <p>
-                  Hulumart shall not be liable for any indirect, incidental, special, or consequential damages arising from the use
+                  FindUsed shall not be liable for any indirect, incidental, special, or consequential damages arising from the use
                   of our services. Our total liability shall not exceed the transaction value of the specific sale or purchase.
                 </p>
               </section>
@@ -105,7 +106,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">9. Intellectual Property</h2>
                 <p>
-                  All content, trademarks, and intellectual property on the Hulumart platform are owned by Hulumart or its licensors.
+                  All content, trademarks, and intellectual property on the FindUsed platform are owned by FindUsed or its licensors.
                   Users may not reproduce, distribute, or create derivative works without explicit permission.
                 </p>
               </section>
@@ -129,7 +130,7 @@ export const PageClient = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">12. Changes to Terms</h2>
                 <p>
-                  Hulumart reserves the right to modify these Terms and Conditions at any time. Users will be notified of significant
+                  FindUsed reserves the right to modify these Terms and Conditions at any time. Users will be notified of significant
                   changes via email or website notification. Continued use of our services after changes constitutes acceptance of
                   the new terms.
                 </p>
@@ -141,7 +142,8 @@ export const PageClient = () => {
                   For questions about these Terms and Conditions, please <Link href="/contact" className="text-primary hover:underline">contact us</Link> at:
                 </p>
                 <p className="mt-2">
-                  We are currently offline and are not accepting enquiries. We will be back soon.
+                  <strong>Email:</strong> findusedstore@gmail.com<br />
+                  <strong>Address:</strong> {businessAddress.full}
                 </p>
               </section>
 
@@ -162,4 +164,3 @@ export const PageClient = () => {
     </>
   );
 };
-

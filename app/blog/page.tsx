@@ -7,14 +7,14 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: { absolute: "Laptop Selling & Buying Guides | Hulumart Journal" },
+  title: { absolute: "Laptop Selling & Buying Guides | FindUsed Journal" },
   description:
-    "Practical laptop selling guides, refurbished buying checklists, and upgrade comparisons. Get clear answers and plan your next step with Hulumart.",
+    "Practical laptop selling guides, refurbished buying checklists, and upgrade comparisons. Get clear answers and plan your next step with FindUsed.",
   keywords: ["laptop blog", "refurbished laptop guide", "selling laptop tips", "tech insights", "laptop comparisons"],
-  alternates: { canonical: "https://www.hulumart.com/blog" },
+  alternates: { canonical: "https://findused.in/blog" },
   openGraph: {
-    title: "Hulumart Blog - Tech Guides & Insights",
-    url: "https://www.hulumart.com/blog",
+    title: "FindUsed Blog - Tech Guides & Insights",
+    url: "https://findused.in/blog",
   },
 };
 
@@ -30,8 +30,8 @@ export default async function BlogPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.hulumart.com" },
-              { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.hulumart.com/blog" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://findused.in" },
+              { "@type": "ListItem", position: 2, name: "Blog", item: "https://findused.in/blog" },
             ],
           }),
         }}
@@ -42,13 +42,13 @@ export default async function BlogPage() {
           __html: jsonLd({
             "@context": "https://schema.org",
             "@type": "Blog",
-            name: "Hulumart Blog",
+            name: "FindUsed Blog",
             description: "Expert guides on buying and selling laptops, tech insights, and market trends",
-            url: "https://www.hulumart.com/blog",
+            url: "https://findused.in/blog",
             publisher: {
               "@type": "Organization",
-              name: "Hulumart",
-              logo: { "@type": "ImageObject", url: "https://www.hulumart.com/assets/hulumart-logo.avif" },
+              name: "FindUsed",
+              logo: { "@type": "ImageObject", url: "https://findused.in/assets/findused-logo.webp" },
             },
           }),
         }}

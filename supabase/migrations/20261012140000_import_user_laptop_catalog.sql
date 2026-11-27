@@ -38,6 +38,16 @@ DECLARE
   reused_models integer := 0;
 BEGIN
   SELECT c.id INTO STRICT category_id FROM public.categories c WHERE c.slug = 'laptop';
+  -- Old databases had these category assignments added through the admin UI.
+  -- Reconstruct them when replaying the migrations into an empty project.
+  UPDATE public.brands b SET category_id = category_id
+  WHERE b.category_id IS NULL AND b.slug IN (
+    SELECT DISTINCT entry->>'brand_slug' FROM incoming_catalog, jsonb_array_elements(payload) entry
+  );
+  INSERT INTO public.brands(name, slug, category_id)
+  SELECT initcap(source.slug), source.slug, category_id
+  FROM (SELECT DISTINCT entry->>'brand_slug' AS slug FROM incoming_catalog, jsonb_array_elements(payload) entry) source
+  WHERE NOT EXISTS (SELECT 1 FROM public.brands b WHERE b.category_id = category_id AND b.slug = source.slug);
   FOR row IN SELECT jsonb_array_elements(payload) FROM incoming_catalog LOOP
     SELECT b.id INTO STRICT brand_id FROM public.brands b WHERE b.category_id = category_id AND b.slug = row->>'brand_slug';
     -- Reuse existing series, including established family-name aliases.
@@ -52,7 +62,8 @@ BEGIN
     IF model_id IS NULL AND row->>'existing_name' IS NOT NULL THEN
       SELECT m.id INTO model_id FROM public.models m JOIN public.series s ON s.id = m.series_id
         WHERE s.brand_id = brand_id AND m.name = row->>'existing_name' ORDER BY m.created_at, m.id LIMIT 1;
-      IF model_id IS NULL THEN RAISE EXCEPTION 'Expected existing model missing: %', row->>'existing_name'; END IF;
+      -- Fresh projects may not contain models added manually to the old DB.
+      -- Continue to the canonical-name lookup/insert in that case.
     END IF;
     IF model_id IS NULL THEN
       SELECT m.id INTO model_id FROM public.models m WHERE m.series_id = series_id AND

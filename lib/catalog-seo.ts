@@ -8,19 +8,19 @@ export function catalogCopy(data: CatalogPageData) {
   const device = label ? `${label} ${category}` : category;
   if (!segments.length) return {
     heading: "Sell Your Laptop or Desktop Online",
-    title: "Sell Laptop or Desktop: Choose Your Device | Hulumart",
+    title: "Sell Laptop or Desktop: Choose Your Device | FindUsed",
     description: "Choose laptop or desktop to start selling online in Bangalore. Browse brands and models, or request help identifying your computer.",
     detail: "Select the category that matches your computer. Use laptop for a portable computer and desktop for a tower or all-in-one. Keep the charger or power cables ready and list separate monitors and accessories when describing the sale.",
   };
   if (data.model) return {
     heading: `Sell Your ${data.model.name}`,
-    title: `Sell ${data.model.name} in Bangalore | Hulumart`,
+    title: `Sell ${data.model.name} in Bangalore | FindUsed`,
     description: `Request an assessment for your ${data.model.name}. Share condition and pickup details, then confirm the inspected offer and payment terms.`,
     detail: "Check that this exact model matches your device before submitting a request. Describe faults and repairs and confirm the final assessed offer before handover.",
   };
   return {
     heading: `Sell Your Used ${device} Online`,
-    title: `Sell Used ${device} Online in Bangalore | Hulumart`,
+    title: `Sell Used ${device} Online in Bangalore | FindUsed`,
     description: data.selectedSeries
       ? `Choose your ${device} model for a resale assessment in Bangalore. Check processor, memory, storage, and condition before requesting pickup.`
       : data.brand

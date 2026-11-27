@@ -1,5 +1,7 @@
+import BrandLogo from "@/components/BrandLogo";
 import Link from "next/link";
-import { Facebook, Linkedin, Instagram } from "lucide-react";
+import { Phone, Mail, MessageCircle } from "lucide-react";
+import { businessContact, whatsappUrl } from "@/lib/business-contact";
 import { serviceAreas } from "@/lib/service-areas";
 
 const Footer = () => {
@@ -9,10 +11,14 @@ const Footer = () => {
         <div className="grid grid-cols-2 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-7">
           {/* Logo - full width on mobile */}
           <div className="col-span-2 sm:col-span-1 space-y-3 sm:space-y-4">
-            <img src="/assets/hulumart-logo.avif" alt="Hulumart Logo" className="h-auto w-48 object-contain dark:rounded-lg dark:bg-white dark:p-2" />
+            <BrandLogo className="w-44 sm:w-48" />
             <p className="text-xs sm:text-sm text-muted-foreground">
               India's most trusted platform for selling used laptops and desktops.
             </p>
+            <div className="space-y-2 text-sm">
+              <a href={`tel:${businessContact.phone}`} className="block text-primary hover:underline">{businessContact.phoneDisplay}</a>
+              <a href={`mailto:${businessContact.email}`} className="block break-all text-primary hover:underline">{businessContact.email}</a>
+            </div>
           </div>
 
           <div>
@@ -67,16 +73,16 @@ const Footer = () => {
 
         <div className="mt-8 sm:mt-12 border-t pt-6 sm:pt-8">
           <div className="flex flex-col items-center justify-between gap-3 sm:gap-4 text-xs sm:text-sm text-muted-foreground md:flex-row">
-            <p>&copy; {new Date().getFullYear()} Hulumart. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} FindUsed. All rights reserved.</p>
             <div className="flex items-center gap-4">
-              <a href="/contact" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Communication is currently offline">
-                <Facebook className="h-4 w-4 sm:h-5 sm:w-5" />
+              <a href={`tel:${businessContact.phone}`} className="hover:text-primary transition-colors" aria-label="Call FindUsed">
+                <Phone className="h-4 w-4 sm:h-5 sm:w-5" />
               </a>
-              <a href="/contact" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Communication is currently offline">
-                <Instagram className="h-4 w-4 sm:h-5 sm:w-5" />
+              <a href={`mailto:${businessContact.email}`} className="hover:text-primary transition-colors" aria-label="Email FindUsed">
+                <Mail className="h-4 w-4 sm:h-5 sm:w-5" />
               </a>
-              <a href="/contact" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Communication is currently offline">
-                <Linkedin className="h-4 w-4 sm:h-5 sm:w-5" />
+              <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="WhatsApp FindUsed">
+                <MessageCircle className="h-4 w-4 sm:h-5 sm:w-5" />
               </a>
             </div>
             <p className="flex items-center gap-2">

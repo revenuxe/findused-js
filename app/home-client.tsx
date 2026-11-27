@@ -20,7 +20,7 @@ export function HomeClient() {
       <Header />
       <main className="flex-1">
         <Hero
-          title={<>Sell Your Used Laptop <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">in Bangalore</span></>}
+          title={<>Sell Your Used Laptop <span className="text-primary">in Bangalore</span></>}
           description="Sell your old laptop or desktop online in Bangalore. Get a quote, free doorstep pickup, and payment after device verification. Trusted by 500+ happy customers."
         />
         

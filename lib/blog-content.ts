@@ -6,14 +6,14 @@ const windowsSupport = 'https://support.microsoft.com/en-us/windows/deployment/u
 
 function guide(slug: string, title: string, excerpt: string, category: string, keywords: string[], content: string): BlogPost {
   const metaTitles: Record<string, string> = {
-    'best-place-to-sell-used-laptop-bangalore': 'Where to Sell a Used Laptop in Bangalore | Hulumart',
-    'prepare-laptop-for-sale': 'Prepare Your Laptop for Sale: A Safe Checklist | Hulumart',
-    'buying-refurbished-laptop-guide': 'Refurbished Laptop Buying Guide: 10 Checks | Hulumart',
-    'refurbished-vs-new-laptops': 'Refurbished vs New Laptops: Which to Choose? | Hulumart',
-    'sell-used-laptop-bangalore': 'Sell Your Used Laptop in Bangalore: A Guide | Hulumart',
-    'how-to-get-highest-resale-value-for-laptop': 'Laptop Resale Value: How to Compare Better Offers | Hulumart',
+    'best-place-to-sell-used-laptop-bangalore': 'Where to Sell a Used Laptop in Bangalore | FindUsed',
+    'prepare-laptop-for-sale': 'Prepare Your Laptop for Sale: A Safe Checklist | FindUsed',
+    'buying-refurbished-laptop-guide': 'Refurbished Laptop Buying Guide: 10 Checks | FindUsed',
+    'refurbished-vs-new-laptops': 'Refurbished vs New Laptops: Which to Choose? | FindUsed',
+    'sell-used-laptop-bangalore': 'Sell Your Used Laptop in Bangalore: A Guide | FindUsed',
+    'how-to-get-highest-resale-value-for-laptop': 'Laptop Resale Value: How to Compare Better Offers | FindUsed',
   };
-  return { id: `editorial-${slug}`, slug, title, excerpt, category, keywords, content, author: 'Hulumart Editorial Team', created_at: '2026-10-02T00:00:00+05:30', updated_at: '2026-10-02T00:00:00+05:30', featured_image: null, meta_title: metaTitles[slug] || `${title} | Hulumart`, meta_description: excerpt };
+  return { id: `editorial-${slug}`, slug, title, excerpt, category, keywords, content, author: 'FindUsed Editorial Team', created_at: '2026-10-02T00:00:00+05:30', updated_at: '2026-10-02T00:00:00+05:30', featured_image: null, meta_title: metaTitles[slug] || `${title} | FindUsed`, meta_description: excerpt };
 }
 
 export const editorialPosts: BlogPost[] = [
@@ -39,7 +39,7 @@ There is no guaranteed winner for every laptop. An older business machine, a gam
 
 A buyback flow typically starts with the brand, model, specifications, and condition. The buyer uses these details to estimate value, then confirms the hardware before the sale is completed. This is useful when you want an organised process rather than a series of informal messages.
 
-On Hulumart, [select your laptop](/sell/laptop) and provide the requested details to begin. Check the booking information and confirm collection availability for your location. Do not assume a particular pickup time, payment method, or final price until those details are agreed.
+On FindUsed, [select your laptop](/sell/laptop) and provide the requested details to begin. Check the booking information and confirm collection availability for your location. Do not assume a particular pickup time, payment method, or final price until those details are agreed.
 
 Ask how the initial estimate is checked. If an inspection finds a faulty charging port or a different processor, the offer may change. Request an explanation for any revision and agree to the final amount before handing over the device. Keep a copy of the booking and the transaction record.
 
@@ -107,11 +107,11 @@ Check the terms of the offer. An estimate based on your answers may be revised a
 
 ### What should I do next?
 
-Identify your model, record its condition, and compare offers on the same basis. [Start with Hulumart's laptop selling flow](/sell/laptop), or [contact the team](/contact) if you cannot find your model. The right choice is the one whose price, process, and handover arrangements you understand.`),
+Identify your model, record its condition, and compare offers on the same basis. [Start with FindUsed's laptop selling flow](/sell/laptop), or [contact the team](/contact) if you cannot find your model. The right choice is the one whose price, process, and handover arrangements you understand.`),
 
   guide('prepare-laptop-for-sale', 'How to prepare your laptop for sale: a practical checklist', 'Back up your files, remove accounts, reset Windows or macOS, and document your laptop’s condition before you sell or trade it in.', 'Selling Tips', ['prepare laptop for sale', 'reset laptop before selling', 'sell old laptop', 'laptop data backup'], `Before you sell an old laptop, give yourself time to prepare it. Your goal is to keep the files you need, remove access to your accounts, describe the hardware honestly, and hand over a device the buyer can inspect. Cleaning the keyboard helps presentation; checking your backup protects something much more important.
 
-Work through this checklist before a pickup or buyer meeting. If you need a starting estimate, [select your laptop on Hulumart](/sell/laptop) using its current specifications and condition. Save those details before resetting the machine so you can still identify it afterwards.
+Work through this checklist before a pickup or buyer meeting. If you need a starting estimate, [select your laptop on FindUsed](/sell/laptop) using its current specifications and condition. Save those details before resetting the machine so you can still identify it afterwards.
 
 ## Start with ownership and the exact model
 
@@ -391,7 +391,7 @@ No universal coverage follows from the label. Ask for the seller's written terms
 
   guide('sell-used-laptop-bangalore', 'How to sell your used laptop in Bangalore, step by step', 'A practical Bangalore laptop selling guide: identify your model, compare offers, prepare your data, arrange inspection, and confirm payment before handover.', 'Selling Tips', ['sell laptop Bangalore', 'sell old laptop Bangalore', 'used laptop pickup Bangalore', 'laptop resale value'], `Selling a used laptop in Bangalore is easier when you organise the details before requesting an offer. The device's exact specification, its condition, and your handover arrangements all matter. You should understand how the final price is confirmed and protect your files before the laptop leaves you.
 
-This step-by-step guide takes you from identifying the machine to completing the sale. If you already have the model details, [begin with Hulumart's laptop selling flow](/sell/laptop). If you are deciding where to sell, [compare buyback services, dealers, and direct buyers](/blog/best-place-to-sell-used-laptop-bangalore).
+This step-by-step guide takes you from identifying the machine to completing the sale. If you already have the model details, [begin with FindUsed's laptop selling flow](/sell/laptop). If you are deciding where to sell, [compare buyback services, dealers, and direct buyers](/blog/best-place-to-sell-used-laptop-bangalore).
 
 ## Step 1: identify the laptop you are selling
 
@@ -464,7 +464,7 @@ These checks do not require a perfect laptop. They make the sale clearer for bot
 
 ### Can I sell an older laptop in Bangalore?
 
-Ask about the exact model, specification, and condition. Acceptance varies by buyer. If you cannot find the model in the selling flow, [contact Hulumart](/contact) for help rather than selecting a different device.
+Ask about the exact model, specification, and condition. Acceptance varies by buyer. If you cannot find the model in the selling flow, [contact FindUsed](/contact) for help rather than selecting a different device.
 
 ### Can I sell without the original charger?
 
@@ -583,7 +583,7 @@ Check the assumptions, fees, inspection terms, and payment arrangements. Compare
 
 ### How do I start?
 
-[Select your laptop on Hulumart](/sell/laptop) using your specification and condition notes. To compare selling routes in Bangalore first, [read the buyer comparison guide](/blog/best-place-to-sell-used-laptop-bangalore).`),
+[Select your laptop on FindUsed](/sell/laptop) using your specification and condition notes. To compare selling routes in Bangalore first, [read the buyer comparison guide](/blog/best-place-to-sell-used-laptop-bangalore).`),
 ];
 
 // Curated rewrites live with the site so these guides do not depend on a database migration.

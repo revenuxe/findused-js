@@ -6,19 +6,19 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "snnnurtjzdkjweoewrwf.supabase.co",
+        hostname: "jwjditjqyojeyjntsvyh.supabase.co",
       },
       {
         protocol: "https",
-        hostname: "www.hulumart.com",
+        hostname: "findused.in",
       },
     ],
   },
   async redirects() {
-    return ["laptap.in", "www.laptap.in", "hulumart.com"].map(host => ({
+    return ["laptap.in", "www.laptap.in", "hulumart.com", "www.hulumart.com", "www.findused.in"].map(host => ({
         source: "/:path*",
         has: [{ type: "host", value: host }],
-        destination: "https://www.hulumart.com/:path*",
+        destination: "https://findused.in/:path*",
         permanent: true,
       }));
   },

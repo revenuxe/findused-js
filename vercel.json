@@ -8,7 +8,7 @@
           "value": "laptap.in"
         }
       ],
-      "destination": "https://www.hulumart.com/:path*",
+      "destination": "https://findused.in/:path*",
       "permanent": true
     },
     {
@@ -19,7 +19,7 @@
           "value": "www.laptap.in"
         }
       ],
-      "destination": "https://www.hulumart.com/:path*",
+      "destination": "https://findused.in/:path*",
       "permanent": true
     },
     {
@@ -30,7 +30,29 @@
           "value": "hulumart.com"
         }
       ],
-      "destination": "https://www.hulumart.com/:path*",
+      "destination": "https://findused.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.hulumart.com"
+        }
+      ],
+      "destination": "https://findused.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.findused.in"
+        }
+      ],
+      "destination": "https://findused.in/:path*",
       "permanent": true
     }
   ]

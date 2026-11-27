@@ -1,4 +1,4 @@
-const logoImage = "/assets/laptop_logo.webp";
+const logoImage = "/assets/findused-logo.webp";
 
 interface InvoiceData {
   orderId: string;
@@ -227,11 +227,11 @@ export const generateInvoice = async (data: InvoiceData) => {
       <div class="invoice-container">
         <div class="header">
           <div class="logo-section">
-            <img src="${logoImage}" alt="Hulumart.in Logo" class="logo" />
+            <img src="${logoImage}" alt="FindUsed Logo" class="logo" />
             <div class="company-info">
-              <h1>Hulumart.in</h1>
+              <h1>FindUsed</h1>
               <p>Best Place to Sell Your Devices</p>
-              <p>www.laptap.in</p>
+              <p>findused.in</p>
             </div>
           </div>
           <div class="invoice-details">
@@ -305,7 +305,7 @@ export const generateInvoice = async (data: InvoiceData) => {
         </div>
         
         <div class="thank-you">
-          Thank you for choosing Hulumart.in! 🎉
+          Thank you for choosing FindUsed! 🎉
         </div>
         
         <div class="footer">
@@ -313,8 +313,8 @@ export const generateInvoice = async (data: InvoiceData) => {
             <strong>Disclaimer:</strong> This is not a sales invoice. This is just a booking invoice with reference number. 
             Sales invoice will be shared once the device is picked up.
           </p>
-          <p><strong>Hulumart.in</strong> - Your Trusted Device Selling Platform</p>
-          <p>Contact: laptap.in@gmail.com</p>
+          <p><strong>FindUsed</strong> - Your Trusted Device Selling Platform</p>
+          <p>Contact: findusedstore@gmail.com</p>
           <p>This is a computer-generated invoice and does not require a signature.</p>
         </div>
       </div>

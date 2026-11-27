@@ -17,14 +17,15 @@ DECLARE admin_uid UUID; t RECORD;
 BEGIN
   SELECT id INTO admin_uid FROM auth.users
   WHERE lower(email) = 'admin@hulumart.com' AND email_confirmed_at IS NOT NULL;
-  IF admin_uid IS NULL THEN
-    RAISE EXCEPTION 'Create and confirm admin@hulumart.com before applying this migration';
-  END IF;
+  -- Fresh installations may use a different business admin. Provision that
+  -- account in a subsequent migration without requiring a legacy identity.
+  IF admin_uid IS NOT NULL THEN
   INSERT INTO public.profiles (id, email, full_name)
   VALUES (admin_uid, 'admin@hulumart.com', 'Hulumart Admin')
   ON CONFLICT (id) DO NOTHING;
   INSERT INTO public.user_roles (user_id, role) VALUES (admin_uid, 'admin')
   ON CONFLICT (user_id, role) DO NOTHING;
+  END IF;
 
   -- Full application management remains subject to a server-checked admin role.
   FOR t IN SELECT tablename FROM pg_tables WHERE schemaname = 'public' LOOP

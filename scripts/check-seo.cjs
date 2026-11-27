@@ -20,6 +20,10 @@ function load(file) {
 const { sellingLandings, landingDetails } = load('lib/selling-landings.ts');
 const { landingMetadata } = load('lib/landing-seo.ts');
 const { catalogCopy } = load('lib/catalog-seo.ts');
+const { rebrandContent } = load('lib/branding.ts');
+assert.equal(rebrandContent('Hulumart | https://www.hulumart.com/blog/test?ref=old#guide'), 'FindUsed | https://findused.in/blog/test?ref=old#guide');
+assert.equal(rebrandContent('Laptap | https://laptap.in/sell | www.hulumart.com'), 'FindUsed | https://findused.in/sell | findused.in');
+assert.equal(rebrandContent('hulumart.com@gmail.com'), 'findusedstore@gmail.com');
 const routes = Object.keys(sellingLandings);
 for (const field of ['title', 'description', 'canonical', 'detail']) {
   const values = routes.map(route => {
@@ -33,7 +37,7 @@ for (const field of ['title', 'description', 'canonical', 'detail']) {
 }
 for (const route of routes) {
   const meta = landingMetadata(route);
-  assert.equal(meta.alternates.canonical, `https://www.hulumart.com/${route}`);
+  assert.equal(meta.alternates.canonical, `https://findused.in/${route}`);
   assert.equal(meta.description, sellingLandings[route].intro);
   assert.match(meta.title.absolute, /Bangalore/);
 }
@@ -63,8 +67,12 @@ if (fs.existsSync(buildRoot + '/index.html')) {
       assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, file + ': H1 count');
       const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
       assert.ok(title && !titles.has(title), file + ': missing/duplicate title');
+      assert.ok(!/Hulumart|Laptap/i.test(title), file + ': legacy brand in title');
+      assert.ok((title.match(/FindUsed/g) || []).length <= 1, file + ': duplicate brand suffix');
       titles.add(title);
       assert.equal((html.match(/rel="canonical"/g) || []).length, 1, file + ': canonical count');
+      const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+      assert.equal(new URL(canonical).origin, 'https://findused.in', file + ': canonical domain');
       for (const match of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
         JSON.parse(match[1]);
       }
@@ -77,6 +85,7 @@ if (fs.existsSync(buildRoot + '/index.html')) {
   const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
   assert.ok(urls.length > 30);
   assert.equal(new Set(urls).size, urls.length, 'Duplicate sitemap URLs');
+  assert.ok(urls.every(url => new URL(url).origin === 'https://findused.in'), 'Legacy sitemap domain');
   assert.ok(!urls.some(url => /thank-you|\/admin/.test(url)));
   console.log(`Rendered SEO checks passed: ${checked} indexable HTML pages and ${urls.length} sitemap URLs.`);
 }

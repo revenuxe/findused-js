@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin/", "/dashboard/", "/auth/", "/track/"],
       },
     ],
-    sitemap: "https://www.hulumart.com/sitemap.xml",
+    sitemap: "https://findused.in/sitemap.xml",
   };
 }

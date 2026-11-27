@@ -1,10 +1,11 @@
 // Keep previously published CMS articles consistent with the current business.
 export function rebrandContent(text: string): string {
   return text
-    .replace(/laptap\.in@gmail\.com/gi, "hulumart.com@gmail.com")
-    .replace(/https?:\/\/(?:www\.)?laptap\.in/gi, "https://www.hulumart.com")
-    .replace(/\b(?:www\.)?laptap\.in\b/gi, "www.hulumart.com")
-    .replace(/\blaptap\b/gi, "Hulumart");
+    .replace(/(?:laptap\.in|hulumart\.com)@gmail\.com/gi, "findusedstore@gmail.com")
+    .replace(/https?:\/\/(?:www\.)?(?:laptap\.in|hulumart\.com)(?=[:/?#\s)"'<>]|$)/gi, "https://findused.in")
+    .replace(/(?<![\w@.])(?:www\.)?(?:laptap\.in|hulumart\.com)\b(?!@)/gi, "findused.in")
+    .replace(/\blaptap\b/gi, "FindUsed")
+    .replace(/\bhulumart\b(?![.@])/gi, "FindUsed");
 }
 
 export function rebrandBlog<T extends object>(post: T): T {

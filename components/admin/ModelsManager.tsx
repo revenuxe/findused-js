@@ -392,7 +392,7 @@ export function ModelsManager() {
         {/* Add Model Button */}
         <Button 
           onClick={handleOpenAddModal}
-          className="bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-2xl h-10 px-5 text-sm shadow-sm transition-all flex items-center gap-2"
+          className="bg-primary hover:bg-primary/90 text-white font-medium rounded-2xl h-10 px-5 text-sm shadow-sm transition-all flex items-center gap-2"
         >
           <Plus className="h-4 w-4" />
           Add model
@@ -516,11 +516,11 @@ export function ModelsManager() {
                   id="active"
                   checked={active}
                   onCheckedChange={setActive}
-                  className="data-[state=checked]:bg-blue-600"
+                  className="data-[state=checked]:bg-primary"
                 />
                 <Label htmlFor="active">Active</Label>
               </div>
-              <Button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-xl">
+              <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl">
                 {editingModel ? "Update" : "Create"}
               </Button>
             </form>
@@ -536,7 +536,7 @@ export function ModelsManager() {
           <Laptop className="h-10 w-10 mx-auto text-slate-400 mb-3" />
           <p className="text-base font-semibold text-slate-700 dark:text-slate-300 mb-1">No models found</p>
           <p className="text-xs text-slate-500 mb-4">Try selecting a different brand or series, or add a new model.</p>
-          <Button onClick={handleOpenAddModal} size="sm" className="bg-blue-600 hover:bg-blue-700 text-white rounded-xl">
+          <Button onClick={handleOpenAddModal} size="sm" className="bg-primary hover:bg-primary/90 text-white rounded-xl">
             <Plus className="h-4 w-4 mr-1.5" />
             Add Model
           </Button>
@@ -578,7 +578,7 @@ export function ModelsManager() {
                   onCheckedChange={(checked) =>
                     toggleActiveMutation.mutate({ id: model.id, active: checked })
                   }
-                  className="data-[state=checked]:bg-blue-600"
+                  className="data-[state=checked]:bg-primary"
                 />
                 <Button
                   size="icon"

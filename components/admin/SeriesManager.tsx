@@ -230,7 +230,7 @@ export function SeriesManager() {
 
         <Button 
           onClick={handleOpenAddModal}
-          className="bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-2xl h-10 px-5 text-sm shadow-sm transition-all flex items-center gap-2"
+          className="bg-primary hover:bg-primary/90 text-white font-medium rounded-2xl h-10 px-5 text-sm shadow-sm transition-all flex items-center gap-2"
         >
           <Plus className="h-4 w-4" />
           Add series
@@ -280,7 +280,7 @@ export function SeriesManager() {
                   <img src={imageUrl} alt="Current image" className="mt-2 h-20 object-contain rounded-lg" />
                 )}
               </div>
-              <Button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-xl">
+              <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-white rounded-xl">
                 {editingSeries ? "Update" : "Create"}
               </Button>
             </form>
@@ -295,7 +295,7 @@ export function SeriesManager() {
         <div className="p-12 text-center border-2 border-dashed rounded-2xl border-slate-200 dark:border-slate-800">
           <p className="text-base font-semibold text-slate-700 dark:text-slate-300 mb-1">No series found</p>
           <p className="text-xs text-slate-500 mb-4">Try selecting a different brand or add a new series.</p>
-          <Button onClick={handleOpenAddModal} size="sm" className="bg-blue-600 hover:bg-blue-700 text-white rounded-xl">
+          <Button onClick={handleOpenAddModal} size="sm" className="bg-primary hover:bg-primary/90 text-white rounded-xl">
             <Plus className="h-4 w-4 mr-1.5" />
             Add Series
           </Button>

@@ -20,7 +20,11 @@ export const PageClient = () => {
   const loginAttemptRef = useRef(false);
 
   useEffect(() => {
-    // Only check after a login attempt and auth is no longer loading
+    if (!authLoading && user && isAdmin) {
+      router.replace("/admin/dashboard");
+      return;
+    }
+    // Wait until the server-backed role lookup has finished.
     if (loginAttemptRef.current && !authLoading) {
       if (user && isAdmin) {
         router.push("/admin/dashboard");
@@ -85,7 +89,7 @@ export const PageClient = () => {
               <Input
                 id="email"
                 type="email"
-                placeholder="admin@example.com"
+                placeholder="admin@findused.in"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required

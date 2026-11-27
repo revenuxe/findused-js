@@ -3,9 +3,9 @@ import { PageClient } from "./page-client";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
-  title: "Repair Request Submitted - Hulumart",
+  title: { absolute: "Repair Request Submitted - FindUsed" },
   description: "Your repair request has been submitted successfully.",
-  alternates: { canonical: "https://www.hulumart.com/repair/thank-you" },
+  alternates: { canonical: "https://findused.in/repair/thank-you" },
 };
 
 export default function Page() {

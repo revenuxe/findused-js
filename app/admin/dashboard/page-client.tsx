@@ -29,7 +29,7 @@ const Admin = () => {
 
   useEffect(() => {
     if (!loading && !isAdmin) {
-      router.push('/');
+      router.replace('/admin/login');
     }
   }, [isAdmin, loading, router]);
 

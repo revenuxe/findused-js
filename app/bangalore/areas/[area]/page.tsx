@@ -9,13 +9,13 @@ export function generateStaticParams() { return serviceAreas.map(area => ({ area
 export function generateMetadata({ params }: { params: { area: string } }): Metadata {
   const area = serviceAreas.find(item => item.slug === params.area);
   if (!area) notFound();
-  const title = `Sell Used Laptop in ${area.name}, Bangalore | Hulumart`;
-  const url = `https://www.hulumart.com/bangalore/areas/${area.slug}`;
+  const title = `Sell Used Laptop in ${area.name}, Bangalore | FindUsed`;
+  const url = `https://findused.in/bangalore/areas/${area.slug}`;
   return {
     title: { absolute: title }, description: area.intro,
     alternates: { canonical: url },
-    openGraph: { title, description: area.intro, url, type: "website", siteName: "Hulumart", images: [{ url: "/assets/hulumart-logo.png", width: 640, height: 121, alt: "Hulumart" }] },
-    twitter: { card: "summary", title, description: area.intro, images: ["/assets/hulumart-logo.png"] },
+    openGraph: { title, description: area.intro, url, type: "website", siteName: "FindUsed", images: [{ url: "/assets/findused-logo.webp", width: 1148, height: 344, alt: "FindUsed" }] },
+    twitter: { card: "summary", title, description: area.intro, images: ["/assets/findused-logo.webp"] },
   };
 }
 

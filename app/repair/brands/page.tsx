@@ -3,9 +3,9 @@ import { PageClient } from "./page-client";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
-  title: "Select Brand for Repair - Hulumart",
+  title: { absolute: "Select Brand for Repair - FindUsed" },
   description: "Choose your laptop brand for repair service.",
-  alternates: { canonical: "https://www.hulumart.com/repair/brands" },
+  alternates: { canonical: "https://findused.in/repair/brands" },
 };
 
 export default function Page() {
