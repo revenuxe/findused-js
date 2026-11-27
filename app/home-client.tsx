@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Plus, ShieldCheck, Truck, Check } from "lucide-react";
 import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import MarketplaceFooter from "@/components/home/MarketplaceFooter";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import MarketplaceSections from "@/components/home/MarketplaceSections";
 
@@ -60,7 +60,7 @@ export function HomeClient() {
       </div>
       <MarketplaceSections />
     </main>
-    <Footer />
+    <MarketplaceFooter />
     <WhatsAppFloat />
   </div>;
 }
