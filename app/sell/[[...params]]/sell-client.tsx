@@ -248,10 +248,10 @@ export const SellClient = ({ initialData }: { initialData: CatalogPageData }) =>
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="flex-1 bg-muted/20 py-10">
+      <main className={step === "method" ? "flex-1 bg-muted/20 pb-10 pt-3 sm:pt-6 md:py-10" : "flex-1 bg-muted/20 py-10"}>
         <div className="container max-w-7xl px-4">
-          {step !== "booking" && <div className="mb-8 text-center">
-            <h1 className="text-3xl font-bold">{seoCopy.heading}</h1>
+          {step !== "booking" && <div className={step === "method" ? "sr-only" : "mb-8 text-center"}>
+            <h1 className={step === "method" ? "mx-auto max-w-xl text-balance text-2xl font-bold leading-tight sm:text-3xl" : "text-3xl font-bold"}>{seoCopy.heading}</h1>
             {step !== "method" && <>
               <p className="mx-auto mt-3 max-w-2xl leading-7 text-muted-foreground">{seoCopy.description}</p>
               <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{seoCopy.detail}</p>

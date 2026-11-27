@@ -19,29 +19,29 @@ export default function MobileBottomNav() {
   const [open, setOpen] = useState(false);
   if (pathname.startsWith("/admin")) return null;
 
-  const itemClass = "group flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl text-[10px] font-medium leading-4 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary motion-reduce:transition-none";
+  const itemClass = "group flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl text-[10px] font-medium leading-4 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground motion-reduce:transition-none";
   const renderLink = (item: typeof destinations[number]) => {
     const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href === "/sell/laptop" ? "/sell" : item.href);
-    return <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={cn(itemClass, active ? "bg-primary/[0.08] text-primary" : "text-primary hover:bg-primary/[0.08]")}><item.icon className="h-[19px] w-[19px]" strokeWidth={active ? 2.3 : 1.8} /><span className={cn("whitespace-nowrap", active && "font-semibold")}>{item.label}</span><span aria-hidden="true" className={cn("h-0.5 w-3 rounded-full", active ? "bg-primary" : "bg-transparent")} /></Link>;
+    return <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={cn(itemClass, active ? "bg-foreground/[0.08] text-foreground" : "text-foreground hover:bg-foreground/[0.08]")}><item.icon className="h-[19px] w-[19px]" strokeWidth={active ? 2.3 : 1.8} /><span className={cn("whitespace-nowrap", active && "font-semibold")}>{item.label}</span><span aria-hidden="true" className={cn("h-0.5 w-3 rounded-full", active ? "bg-foreground" : "bg-transparent")} /></Link>;
   };
 
   return <>
     <div aria-hidden="true" className="h-[calc(6rem+env(safe-area-inset-bottom))] md:hidden" />
-    <nav aria-label="Mobile primary navigation" className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-40 mx-auto max-w-lg rounded-[24px] border border-primary/[0.08] bg-background/95 p-1.5 shadow-[0_8px_32px_-8px_hsl(var(--foreground)/0.2)] backdrop-blur-xl md:hidden">
+    <nav aria-label="Mobile primary navigation" className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-40 mx-auto max-w-lg rounded-[24px] border border-foreground/[0.08] bg-background/95 p-1.5 shadow-[0_8px_32px_-8px_hsl(var(--foreground)/0.2)] backdrop-blur-xl md:hidden">
       <div className="grid h-16 grid-cols-5 items-center gap-0.5">
         {destinations.slice(0, 2).map(renderLink)}
-        <a href={whatsappUrl("Hi FindUsed, I want to sell my device.")} target="_blank" rel="noopener noreferrer" aria-label="Chat with FindUsed on WhatsApp" className={cn(itemClass, "gap-1 text-primary")}>
-          <span className="-mt-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-lg shadow-primary/25 ring-4 ring-background transition-transform duration-200 group-hover:-translate-y-0.5 group-active:scale-95 motion-reduce:transform-none"><img src="/assets/whatsapp.svg" alt="" className="h-8 w-8" /></span>
+        <a href={whatsappUrl("Hi FindUsed, I want to sell my device.")} target="_blank" rel="noopener noreferrer" aria-label="Chat with FindUsed on WhatsApp" className={cn(itemClass, "gap-1 text-foreground")}>
+          <span className="-mt-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary text-secondary-foreground shadow-lg shadow-secondary/25 ring-4 ring-background transition-transform duration-200 group-hover:-translate-y-0.5 group-active:scale-95 motion-reduce:transform-none"><img src="/assets/whatsapp.svg" alt="" className="h-8 w-8" /></span>
           <span>WhatsApp</span>
         </a>
         {renderLink(destinations[2])}
         <Sheet open={open} onOpenChange={setOpen}>
-          <SheetTrigger className={cn(itemClass, "text-primary hover:bg-primary/[0.08]")}><LayoutGrid className="h-[19px] w-[19px]" strokeWidth={1.8} /><span>Menu</span><span aria-hidden="true" className="h-0.5 w-3" /></SheetTrigger>
+          <SheetTrigger className={cn(itemClass, "text-foreground hover:bg-foreground/[0.08]")}><LayoutGrid className="h-[19px] w-[19px]" strokeWidth={1.8} /><span>Menu</span><span aria-hidden="true" className="h-0.5 w-3" /></SheetTrigger>
           <SheetContent side="bottom" className="max-h-[80dvh] overflow-y-auto rounded-t-3xl pb-[calc(1.5rem+env(safe-area-inset-bottom))]">
             <SheetTitle className="text-left">Explore FindUsed</SheetTitle>
             <SheetDescription className="mt-1 text-left">Sell your device, book a repair, or get help from our team.</SheetDescription>
             <nav aria-label="More navigation" className="mt-5 grid grid-cols-2 gap-2">
-              {[{ href: "/sell/laptop", label: "Sell Laptop" }, { href: "/sell/desktop", label: "Sell Desktop" }, { href: "/repair", label: "Repair Services" }, { href: "/about", label: "About Us" }, { href: "/blog", label: "Blog & Guides" }, { href: "/contact", label: "Contact Us" }].map(item => <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="rounded-xl border p-4 text-sm font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">{item.label}</Link>)}
+              {[{ href: "/sell/laptop", label: "Sell Laptop" }, { href: "/sell/desktop", label: "Sell Desktop" }, { href: "/repair", label: "Repair Services" }, { href: "/about", label: "About Us" }, { href: "/blog", label: "Blog & Guides" }, { href: "/contact", label: "Contact Us" }].map(item => <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className="rounded-xl border p-4 text-sm font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground">{item.label}</Link>)}
             </nav>
           </SheetContent>
         </Sheet>

@@ -13,7 +13,7 @@ const Footer = () => {
           <div className="col-span-2 sm:col-span-1 space-y-3 sm:space-y-4">
             <BrandLogo className="w-44 sm:w-48" />
             <p className="text-xs sm:text-sm text-muted-foreground">
-              India's most trusted platform for selling used laptops and desktops.
+              Buy and sell used items in Bangalore. Explore available categories and speak with the FindUsed team.
             </p>
             <div className="space-y-2 text-sm">
               <a href={`tel:${businessContact.phone}`} className="block text-primary hover:underline">{businessContact.phoneDisplay}</a>

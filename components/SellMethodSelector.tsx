@@ -1,28 +1,42 @@
-"use client";
+﻿"use client";
 
-import { ClipboardCheck, FileText } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { Laptop, FileText, Check } from "lucide-react";
+import { whatsappUrl } from "@/lib/business-contact";
 
 interface Props { category: "laptop" | "desktop"; onEvaluate: () => void; onForm: () => void; }
 
 export function SellMethodSelector({ category, onEvaluate, onForm }: Props) {
-  const url = `https://wa.me/919886579923?text=${encodeURIComponent(`Hi! I want to sell my ${category}.`)}`;
-  return <div className="mx-auto max-w-2xl space-y-4 md:space-y-6">
-    <div className="text-center"><h2 className="text-xl font-bold md:text-2xl">Choose your selling method</h2><p className="mt-1 text-sm text-muted-foreground">Pick the option that works best for you</p></div>
-    <a href={url} target="_blank" rel="noreferrer" className="block">
-      <Card className="group relative overflow-hidden border-2 border-primary/30 transition-all hover:border-primary hover:shadow-lg">
-        <span className="absolute right-3 top-3 rounded-full bg-primary px-2 py-0.5 text-[10px] font-bold text-white">RECOMMENDED</span>
-        <div className="flex flex-col items-center gap-4 p-5 sm:flex-row sm:gap-6 sm:p-7">
-          <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-primary transition group-hover:bg-primary/90"><img src="/assets/whatsapp.svg" alt="WhatsApp" className="h-10 w-10" /></div>
-          <div className="flex-1 text-center sm:text-left"><h3 className="text-lg font-bold">Sell through WhatsApp</h3><p className="text-sm font-medium text-primary">Instant response · Fastest way to sell</p><p className="mt-1 text-xs text-muted-foreground">Chat directly with our team and get help booking your pickup.</p></div>
-          <Button className="w-full bg-primary font-semibold text-white hover:bg-primary/90 sm:w-auto">Chat now</Button>
-        </div>
-      </Card>
-    </a>
-    <div className="grid grid-cols-2 gap-3 md:gap-4">
-      <Card onClick={onEvaluate} className="group cursor-pointer border-2 p-4 text-center transition hover:border-primary hover:shadow-lg md:p-6"><div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary/20"><ClipboardCheck className="h-7 w-7 text-primary" /></div><h3 className="text-sm font-bold md:text-lg">Select your device</h3><p className="mt-1 text-[11px] text-muted-foreground md:text-xs">Choose your brand, series and model</p><Button className="mt-4 w-full" size="sm">Select device</Button></Card>
-      <Card onClick={onForm} className="group cursor-pointer border-2 p-4 text-center transition hover:border-primary hover:shadow-lg md:p-6"><div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-xl bg-primary/10 group-hover:bg-primary/20"><FileText className="h-7 w-7 text-primary" /></div><h3 className="text-sm font-bold md:text-lg">Simple form</h3><p className="mt-1 text-[11px] text-muted-foreground md:text-xs">Submit details and we’ll call you</p><Button variant="outline" className="mt-4 w-full" size="sm">Fill form</Button></Card>
+  const url = whatsappUrl(`Hi FindUsed, I want to sell my ${category}.`);
+  const optionClass = "group flex min-w-0 flex-col items-start rounded-[20px] border border-secondary bg-secondary p-3.5 text-left text-secondary-foreground shadow-[0_3px_12px_-6px_hsl(var(--foreground)/0.15)] transition-all duration-200 hover:border-secondary/80 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98] motion-reduce:transition-none sm:p-5";
+
+  return <section aria-labelledby="selling-method-heading" className="mx-auto max-w-2xl space-y-3 sm:space-y-4">
+    <div className="pb-1 text-center">
+      <h2 id="selling-method-heading" className="text-lg font-semibold tracking-tight sm:text-xl">How would you like to sell?</h2>
     </div>
-  </div>;
+
+    <a href={url} target="_blank" rel="noopener noreferrer" className="group block overflow-hidden rounded-[22px] bg-secondary p-4 text-secondary-foreground shadow-[0_8px_24px_-10px_hsl(var(--secondary)/0.45)] transition-all duration-200 hover:shadow-[0_12px_28px_-10px_hsl(var(--secondary)/0.5)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 motion-reduce:transition-none dark:bg-secondary dark:text-secondary-foreground sm:p-5">
+      <div className="flex items-center gap-3.5">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-white/20 bg-white/15"><img src="/assets/whatsapp.svg" alt="" width={30} height={30} /></span>
+        <div className="min-w-0 flex-1">
+          <span className="mb-1 inline-flex items-center gap-1 rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold leading-3 tracking-wide"><Check aria-hidden="true" className="h-3 w-3" />Recommended</span>
+          <h3 className="text-base font-bold leading-6 tracking-tight sm:text-xl">Sell through WhatsApp</h3>
+          <p className="mt-0.5 text-xs leading-4 opacity-85 sm:text-sm">A direct chat. A simpler way to sell.</p>
+        </div>
+      </div>
+      <span className="mt-3.5 flex min-h-10 items-center justify-center rounded-xl bg-white px-4 text-sm font-semibold text-secondary shadow-sm transition-colors group-hover:bg-white/90 dark:text-secondary">Start a conversation</span>
+    </a>
+
+    <div className="grid grid-cols-2 gap-3">
+      <button type="button" onClick={onEvaluate} className={optionClass}>
+        <span className="mb-2.5 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-secondary-foreground transition-colors group-hover:bg-white/20"><Laptop aria-hidden="true" className="h-5 w-5" strokeWidth={1.8} /></span>
+        <span className="text-sm font-semibold tracking-tight text-secondary-foreground sm:text-base">Select your device</span>
+        <span className="mt-1 text-xs leading-4 text-secondary-foreground/75">Browse brands &amp; models</span>
+      </button>
+      <button type="button" onClick={onForm} className={optionClass}>
+        <span className="mb-2.5 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-secondary-foreground transition-colors group-hover:bg-white/20"><FileText aria-hidden="true" className="h-5 w-5" strokeWidth={1.8} /></span>
+        <span className="text-sm font-semibold tracking-tight text-secondary-foreground sm:text-base">Request a callback</span>
+        <span className="mt-1 text-xs leading-4 text-secondary-foreground/75">Leave the details to us</span>
+      </button>
+    </div>
+  </section>;
 }

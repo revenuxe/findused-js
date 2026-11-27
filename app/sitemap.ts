@@ -30,6 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: "https://findused.in/", changeFrequency: "daily", priority: 1.0 },
+    { url: "https://findused.in/laptop", changeFrequency: "weekly", priority: 0.95 },
     { url: "https://findused.in/sell", changeFrequency: "daily", priority: 0.95 },
     { url: "https://findused.in/sell/laptop", changeFrequency: "daily", priority: 0.9 },
     { url: "https://findused.in/sell/desktop", changeFrequency: "daily", priority: 0.9 },

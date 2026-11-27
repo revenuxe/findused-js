@@ -52,7 +52,7 @@ for (const field of ['title', 'description', 'heading', 'detail']) {
 console.log(`SEO checks passed: ${routes.length} distinct landing pages and ${cases.length} catalog intents.`);
 
 // Validate what crawlers receive after a production build, not just source strings.
-const buildRoot = '.next/server/app';
+const buildRoot = path.join(process.env.NEXT_BUILD_DIR || '.next', 'server', 'app');
 if (fs.existsSync(buildRoot + '/index.html')) {
   const titles = new Set();
   let checked = 0;

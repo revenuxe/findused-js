@@ -16,11 +16,11 @@ const analyticsEnabled = Boolean(analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId
 export const metadata: Metadata = {
   metadataBase: new URL("https://findused.in"),
   title: {
-    default: "Sell Used Laptop and Desktop in Bangalore | Same-Day Cash – FindUsed",
+    default: "Buy & Sell Used Items in Bangalore | FindUsed",
     template: "%s | FindUsed",
   },
   description:
-    "Sell used laptop & desktop in Bangalore at the best price. Instant quote, same-day pickup, quick cash, and 500+ happy customers. Trusted, safe & hassle-free",
+    "Buy and sell used items in Bangalore with FindUsed. Explore available categories, ask about pre-owned items, and discuss condition, price, and handover.",
   keywords: [
     "sell laptop bangalore",
     "sell desktop",
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://findused.in/",
-    title: "Sell Used Laptop and Desktop in Bangalore | Same-Day Cash – FindUsed",
+    title: "Buy & Sell Used Items in Bangalore | FindUsed",
     description:
-      "Sell used laptop & desktop in Bangalore at the best price. Instant quote, same-day pickup, quick cash, and 500+ happy customers.",
+      "Buy and sell used items in Bangalore with FindUsed. Explore categories and speak with our team about availability, condition, price, and handover.",
     siteName: "FindUsed",
     locale: "en_IN",
     images: [{ url: "/assets/findused-logo.webp", width: 1148, height: 344, alt: "FindUsed — Buy it. Sell it. Repeat it." }],
   },
   twitter: {
     card: "summary",
-    title: "Sell Used Laptop and Desktop in Bangalore | Same-Day Cash – FindUsed",
+    title: "Buy & Sell Used Items in Bangalore | FindUsed",
     description:
       "Sell used laptop & desktop in Bangalore at the best price. Instant quote, same-day pickup, quick cash, and 500+ happy customers.",
     images: ["/assets/findused-logo.webp"],
@@ -59,7 +59,8 @@ export const metadata: Metadata = {
   },
 
   icons: {
-    icon: { url: "/icon.svg", type: "image/svg+xml" },
+    icon: { url: "/favicon.ico?v=db51881b0d", type: "image/x-icon" },
+    shortcut: "/favicon.ico?v=db51881b0d",
     apple: "/assets/findused-logo.webp",
   },
 };

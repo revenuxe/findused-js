@@ -1,32 +1,16 @@
 import type { Metadata } from "next";
 import { HomeClient } from "./home-client";
+import { homeFaqs } from "@/lib/home-content";
 
 export const metadata: Metadata = {
-  title: { absolute: "Sell Used Laptop Online in Bangalore | FindUsed" },
+  title: { absolute: "Buy & Sell Used Items in Bangalore | FindUsed" },
   description:
-    "Sell your used laptop or desktop online in Bangalore. Get a quote, free doorstep pickup, and payment after verification. Trusted by 500+ happy customers.",
-  keywords: [
-    "sell old laptop Bengaluru",
-    "sell used laptop online",
-    "sell desktop computer",
-    "laptop buyback India",
-    "instant cash for laptop",
-    "sell MacBook Bengaluru",
-    "sell gaming laptop",
-    "sell Dell laptop",
-    "sell HP laptop",
-    "sell Lenovo laptop",
-    "best price for old laptop",
-    "laptop resale value",
-    "sell broken laptop",
-    "doorstep laptop pickup Bengaluru",
-    "instant payment laptop sale",
-    "quick cash for electronics Bengaluru",
-  ],
+    "Buy and sell used items in Bangalore with FindUsed. Explore selling categories, ask about pre-owned items, and agree on condition, price, and handover.",
+  keywords: ["buy and sell used items Bangalore", "second hand items Bangalore", "buy used items Bangalore", "sell used items Bangalore", "pre-owned items Bangalore", "used electronics Bangalore"],
   openGraph: {
-    title: "Sell Used Laptop Online in Bangalore | FindUsed",
+    title: "Buy & Sell Used Items in Bangalore | FindUsed",
     description:
-      "Sell your used laptop or desktop online in Bangalore. Get a quote, free doorstep pickup, and payment after verification. Trusted by 500+ happy customers.",
+      "Buy and sell used items in Bangalore with FindUsed. Explore selling categories, ask about pre-owned items, and agree on condition, price, and handover.",
     type: "website",
     url: "https://findused.in",
     images: [{ url: "/assets/findused-logo.webp", width: 1148, height: 344, alt: "FindUsed" }],
@@ -35,9 +19,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Sell Used Laptop Online in Bangalore | FindUsed",
+    title: "Buy & Sell Used Items in Bangalore | FindUsed",
     description:
-      "Sell your used laptop or desktop online in Bangalore. Get a quote, free doorstep pickup, and payment after verification.",
+      "Buy and sell used items in Bangalore. Explore FindUsed categories and contact our team about availability, condition, price, and handover.",
     images: ["/assets/findused-logo.webp"],
   },
   alternates: {
@@ -65,6 +49,7 @@ export default function HomePage() {
           }),
         }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: homeFaqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) }).replace(/</g, "\\u003c") }} />
       <HomeClient />
     </>
   );
